@@ -1,151 +1,633 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="description" content="Prayaan Cabs Tiruppur for tour packages, outstation cabs and private travel from Tiruppur.">
-<title>Prayaan Cabs Tiruppur | Tour Packages & Cab Enquiry</title>
-<link rel="shortcut icon" href="../images/favicon.png">
-<link rel="icon" type="image/png" href="../images/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-17734250014"></script>
-<script defer src="../assets/js/tracking.js"></script>
-<link href="../style.css?v=6.1" rel="stylesheet">
-<link href="../assets/css/premium.css?v=12.18.2" rel="stylesheet">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<meta content="Premium cab rental, airport transfer, corporate travel and tour package services from Tiruppur." name="description"/>
+<title>Prayaan Cabs Tiruppur | Premium Cab Booking &amp; Tour Packages</title>
+<link href="../images/favicon.png" rel="shortcut icon"/>
+<link href="../images/favicon.png" rel="icon" type="image/png"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=AW-17734250014"></script>
+<script defer="" src="../assets/js/tracking.js"></script>
+<link href="../style.css?v=6.1" rel="stylesheet"/><link href="../assets/css/premium.css?v=12.18.2" rel="stylesheet"/>
 <link href="../assets/css/sharp.css?v=6.1" rel="stylesheet">
-<link href="tiruppur.css?v=1.1" rel="stylesheet">
+<link href="../assets/css/vehicle-ui.css?v=8.0" rel="stylesheet">
+<link href="../assets/css/home-unified.css?v=12.18.4" rel="stylesheet">
+<link href="../assets/css/site-elevated.css?v=12.18.5" rel="stylesheet">
+<link href="../assets/css/mobile-contact.css?v=12.18.5" rel="stylesheet">
 </head>
-<body class="tiruppur-home">
-<div id="site-header"></div><script src="../assets/js/header.js"></script>
-<main>
-<section class="booking-hub-section booking-first-screen mtp-enquiry-first" id="enquiry">
-  <div class="container">
-    <div class="booking-premium-heading reveal">
-      <span class="section-eyebrow">Prayaan Cabs Tiruppur</span>
-    </div>
+<body class="home-page page-index" data-booking-city="Tiruppur" data-booking-state="Tamil Nadu">
+<div id="site-header"></div><script src="../assets/js/header.js?v=12.18.5"></script>
 
-    <div class="booking-hub-card reveal delay">
-      <div class="booking-form-card mtp-enquiry-card">
-        <div class="mtp-form-intro">
-          <div>
-            <span class="mtp-form-kicker">Plan Your Journey From Tiruppur</span>
-          </div>
-        </div>
-
-        <form id="tiruppurEnquiryForm" data-prevent-submit="true" novalidate>
-          <div class="mtp-route-grid">
-            <div class="mtp-field">
-              <label class="form-label" for="mtpFrom"><i class="bi bi-geo-alt"></i> Pickup / From</label>
-              <input class="form-control" id="mtpFrom" type="text" placeholder="Enter your pickup location" autocomplete="off" required>
-            </div>
-            <div class="mtp-route-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></div>
-            <div class="mtp-field">
-              <label class="form-label" for="mtpDestination"><i class="bi bi-signpost-split"></i> Destination</label>
-              <input class="form-control" id="mtpDestination" type="text" placeholder="Ooty / Kodaikanal / Munnar..." autocomplete="off" required>
-            </div>
-            <div class="mtp-route-arrow" aria-hidden="true"><i class="bi bi-arrow-right"></i></div>
-            <div class="mtp-field">
-              <label class="form-label" for="mtpDrop"><i class="bi bi-geo"></i> Drop Location</label>
-              <input class="form-control" id="mtpDrop" type="text" placeholder="Enter your drop location" autocomplete="off" required>
-            </div>
-          </div>
-
-          <div class="mtp-form-divider"><span>Travel schedule</span></div>
-
-          <div class="row g-3 mtp-detail-grid">
-            <div class="col-lg-6">
-              <div class="mtp-field">
-                <label class="form-label" for="mtpPickupDateTime"><i class="bi bi-calendar2-check"></i> Pickup Date &amp; Time</label>
-                <input class="form-control" id="mtpPickupDateTime" type="datetime-local" required>
-              </div>
-            </div>
-            <div class="col-lg-6">
-              <div class="mtp-field">
-                <label class="form-label" for="mtpDropDateTime"><i class="bi bi-calendar2-week"></i> Drop Date &amp; Time</label>
-                <input class="form-control" id="mtpDropDateTime" type="datetime-local" required>
-              </div>
-            </div>
-            <div class="col-lg-6">
-              <div class="mtp-field">
-                <label class="form-label" for="mtpVehicle"><i class="bi bi-car-front"></i> Vehicle Selection</label>
-                <select class="form-select" id="mtpVehicle" required>
-                  <option value="">Select vehicle</option>
-                  <option>Sedan (4+1)</option>
-                  <option>Ertiga (6+1)</option>
-                  <option>Innova (7+1)</option>
-                  <option>Innova Crysta (6+1)</option>
-                  <option>Innova Crysta (7+1)</option>
-                  <option>Toyota Hycross (7+1)</option>
-                  <option>Tempo Traveller (12-18 Seater)</option>
-                  <option>Urbania (12-16 Seater)</option>
-                  <option>Coach (21 Seater)</option>
-                </select>
-                <small>Seating is shown as passenger capacity + driver where applicable.</small>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-6">
-              <div class="mtp-field">
-                <label class="form-label" for="mtpPassengers"><i class="bi bi-people"></i> Passenger Count</label>
-                <input class="form-control" id="mtpPassengers" type="number" min="1" placeholder="4" required>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-6">
-              <fieldset class="mtp-field mtp-accommodation-field">
-                <legend><i class="bi bi-building"></i> Accommodation?</legend>
-                <div class="mtp-choice-group" role="radiogroup" aria-label="Accommodation required">
-                  <label class="mtp-choice"><input type="radio" name="mtpAccommodation" value="No" checked><span>No</span></label>
-                  <label class="mtp-choice"><input type="radio" name="mtpAccommodation" value="Yes"><span>Yes</span></label>
-                </div>
-              </fieldset>
-            </div>
-          </div>
-
-          <div class="mtp-form-footer">
-            <p><i class="bi bi-shield-check"></i> Your enquiry is only prepared for WhatsApp preview. No online payment is collected here.</p>
-            <button class="package-submit-btn mtp-preview-btn" id="mtpPreviewBtn" type="button">Preview Enquiry <i class="bi bi-arrow-right"></i></button>
-          </div>
-        </form>
-      </div>
-    </div>
-  </div>
-</section>
-<section class="section-shell">
-  <div class="container">
-    <div class="section-heading reveal"><span class="section-eyebrow">Tiruppur Based Travel</span><h2>Prayaan Cabs Tiruppur</h2><p>Private cab support for hill stations, family tours, pilgrimage trips and South India routes starting from Tiruppur.</p></div>
-    <div class="row g-4">
-      <div class="col-md-4 reveal"><div class="value-card"><i class="bi bi-mountains"></i><h3>Popular Hill Routes</h3><p>Convenient Tiruppur pickup for Ooty, Kodaikanal, Munnar, Valparai and other hill destinations.</p></div></div>
-      <div class="col-md-4 reveal"><div class="value-card"><i class="bi bi-car-front"></i><h3>Private Vehicles</h3><p>Choose from sedans, MPVs, Innova Crysta, Tempo Traveller and Urbania.</p></div></div>
-      <div class="col-md-4 reveal"><div class="value-card"><i class="bi bi-luggage"></i><h3>45 Tour Packages</h3><p>Explore the same complete package collection with routes starting from Tiruppur.</p></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="section-shell package-showcase">
-  <div class="container">
-    <div class="section-heading reveal"><span class="section-eyebrow">Popular Routes</span><h2>Tour Packages From Tiruppur</h2><p>Open a package to view the itinerary and send a package-specific enquiry.</p></div>
-    <div class="row g-4">
-      <div class="col-lg-4 col-md-6"><a class="mtp-tour-card reveal" href="tour-packages.html#ooty-2d"><img src="../images/ooty.webp" alt="Ooty and Coonoor tour from Tiruppur"><div><small>2 Days / 1 Night</small><h3>Ooty &amp; Coonoor</h3><p>Tiruppur → Ooty → Coonoor → Tiruppur</p></div></a></div>
-      <div class="col-lg-4 col-md-6"><a class="mtp-tour-card reveal" href="tour-packages.html#kodaikanal-2d"><img src="../images/kodaikanal.webp" alt="Kodaikanal tour from Tiruppur"><div><small>2 Days / 1 Night</small><h3>Kodaikanal</h3><p>Tiruppur → Kodaikanal → Tiruppur</p></div></a></div>
-      <div class="col-lg-4 col-md-6"><a class="mtp-tour-card reveal" href="tour-packages.html#munnar-2d"><img src="../images/munnar.webp" alt="Munnar tour from Tiruppur"><div><small>2 Days / 1 Night</small><h3>Munnar</h3><p>Tiruppur → Munnar → Tiruppur</p></div></a></div>
-    </div>
-    <div class="text-center mt-4"><a class="btn-main" href="tour-packages.html">View All 45 Tour Packages <i class="bi bi-arrow-right"></i></a><p class="cross-location-note">Starting elsewhere? Explore <a href="/tour-packages.html">tour packages from Coimbatore</a>, <a href="/mettupalayam/tour-packages.html">Mettupalayam</a>, <a href="/pollachi/tour-packages.html">Pollachi</a> or <a href="/palakkad/tour-packages.html">Palakkad</a>.</p></div>
-  </div>
-</section>
-
-<section class="section-shell cta-panel-section"><div class="container"><div class="cta-panel reveal"><h2>Need help choosing a route?</h2><p>Send the enquiry above or browse package itineraries prepared for Tiruppur pickup.</p><div><a class="btn-main" href="#enquiry">Send Enquiry</a><a class="btn-ghost dark" href="tour-packages.html">Tour Packages</a></div></div></div></section>
-</main>
-
-<div class="modal fade" id="mtpPreviewModal" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered"><div class="modal-content preview-modal"><div class="modal-header"><h5 class="modal-title">Confirm Your Enquiry</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body" id="mtpPreviewContent"></div><div class="modal-footer"><button class="modal-cancel" id="mtpEditPreview" type="button">Edit</button><button class="modal-send" id="mtpSubmitWhatsapp" type="button">Submit Enquiry</button></div></div></div>
+<main><section class="booking-hub-section booking-first-screen" id="booking">
+<span id="enquiry" class="booking-legacy-anchor" aria-hidden="true"></span>
+<div class="booking-motion-bg" aria-hidden="true">
+  <div class="booking-motion-grid"></div>
+  <span class="booking-particle p1"></span><span class="booking-particle p2"></span><span class="booking-particle p3"></span><span class="booking-particle p4"></span>
+  <span class="booking-particle p5"></span><span class="booking-particle p6"></span><span class="booking-particle p7"></span><span class="booking-particle p8"></span>
+  <span class="booking-particle p9"></span><span class="booking-particle p10"></span><span class="booking-particle p11"></span><span class="booking-particle p12"></span>
+  <span class="booking-light-beam beam-a"></span><span class="booking-light-beam beam-b"></span>
 </div>
+<div class="container"><div class="booking-premium-heading reveal">
+<span class="section-eyebrow">Instant Cab Booking</span>
+<h2>Plan the ride. See the fare. Choose your car.</h2>
+<p>Enter your trip details, compare suitable vehicles and continue through the secure payment flow.</p>
+</div>
+<div class="booking-hub-card reveal delay">
+<!-- <div aria-label="Booking options" class="booking-mode-tabs" role="tablist">
+  <button class="booking-mode-btn active" data-booking-mode="online" type="button">Book Online</button>
+<button class="booking-mode-btn" data-booking-mode="enquiry" type="button">Enquire Now</button>
 
-<div id="site-footer"></div><script src="../assets/js/footer.js"></script>
+</div> -->
+<div class="booking-mode-panel" id="enquiryPanel">
+<div class="enquiry-panel-wrap">
+<div class="enquiry-card">
+<h3>Quick Enquiry</h3>
+<p>Fill your trip details and send directly to WhatsApp. Our team will confirm package availability and pricing.</p>
+<form data-prevent-submit="true" id="tripForm">
+<div class="form-group">
+<label for="destination">Where are you planning to visit?</label>
+<input id="destination" placeholder="Example: Ooty, Munnar, Rameswaram" required="" type="text"/>
+</div>
+<div class="step-fields" id="locationFields">
+<div class="row g-3">
+<div class="col-md-6 form-group">
+<label for="pickup">Pickup Location</label>
+<input id="pickup" placeholder="Enter pickup location" type="text"/>
+</div>
+<div class="col-md-6 form-group">
+<label for="drop">Drop Location</label>
+<input id="drop" placeholder="Enter drop location" type="text"/>
+</div>
+</div>
+</div>
+<div class="step-fields" id="dateFields">
+<div class="row g-3">
+<div class="col-md-6 form-group">
+<label for="pickupDate">Pickup Date &amp; Time</label>
+<input id="pickupDate" type="datetime-local"/>
+</div>
+<div class="col-md-6 form-group">
+<label for="dropDate">Drop Date &amp; Time</label>
+<input id="dropDate" type="datetime-local"/>
+</div>
+</div>
+</div>
+<div class="step-fields" id="vehicleFields">
+<div class="row g-3">
+<div class="col-md-6 form-group">
+<label for="vehicle">Vehicle Selection</label>
+<select id="vehicle">
+<option value="">Select Vehicle</option>
+<option>Sedan (4+1)</option>
+<option>Ertiga (6+1)</option>
+<option>Innova (7+1)</option>
+<option>Innova Crysta (6+1)</option>
+<option>Innova Crysta (7+1)</option>
+<option>Toyota Hycross</option>
+<option>Tempo Traveller (12-18 Seater)</option>
+<option>Urbania (12-16 Seater)</option>
+<option>Coach (21 Seater)</option>
+</select>
+</div>
+<div class="col-md-6 form-group">
+<label for="passengers">Passenger Count</label>
+<input id="passengers" min="1" placeholder="Example: 4" type="number"/>
+</div>
+</div>
+</div>
+<div class="step-fields" id="stayFields">
+<div class="form-group">
+<label for="accommodation">Accommodation Needed?</label>
+<select id="accommodation">
+<option value="">Select Option</option>
+<option value="No">No</option>
+<option value="Yes">Yes</option>
+</select>
+</div>
+</div>
+<div class="step-fields" id="guestFields">
+<div class="note">Children above 10 years will be considered as adults.</div>
+<div class="row g-3">
+<div class="col-md-6 form-group">
+<label for="adults">Adult Count</label>
+<input id="adults" min="1" placeholder="Adults" type="number"/>
+</div>
+<div class="col-md-6 form-group">
+<label for="children">Child Count</label>
+<input id="children" min="0" placeholder="Children" type="number"/>
+</div>
+</div>
+</div>
+<button class="submit-btn w-100" id="previewBtn" type="button">Preview &amp; Submit</button>
+</form>
+</div>
+<aside class="enquiry-side-card">
+<div>
+<h3>Custom tour support</h3>
+<p>Best for tour packages, multi-day plans, accommodation help, family trips and group travel.</p>
+</div>
+<div class="enquiry-points">
+<div><i class="bi bi-whatsapp"></i><span>WhatsApp confirmation</span></div>
+<div><i class="bi bi-calendar2-check"></i><span>Dates, route and vehicle captured</span></div>
+<div><i class="bi bi-building-check"></i><span>Accommodation option included</span></div>
+</div>
+</aside>
+</div>
+</div>
+<div class="booking-mode-panel active" id="onlinePanel">
+
+<div class="booking-form-card p-3 shadow-sm">
+<!-- Trip Type Selector -->
+<div class="trip-type-selector-horizontal d-flex justify-content-center gap-3 mb-3">
+<div class="trip-type-btn-horizontal active p-2" data-trip="oneway">
+<i class="fas fa-route me-1"></i><span>One Way</span>
+</div>
+<div class="trip-type-btn-horizontal p-2" data-trip="roundtrip">
+<i class="fas fa-exchange-alt me-1"></i><span>Round Trip</span>
+</div>
+<div class="trip-type-btn-horizontal p-2" data-trip="local">
+<i class="fas fa-map-marked-alt me-1"></i><span>Local</span>
+</div>
+</div>
+<form data-prevent-submit="true" id="bookingForm">
+<!-- One Way Form -->
+<div class="form-section active" id="onewayForm">
+<div class="row g-3">
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-map-marker-alt"></i> From</label>
+<input class="form-control location-input" id="onewayPickup" placeholder="Enter starting location" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-flag-checkered"></i> To</label>
+<input class="form-control location-input" id="onewayDrop" placeholder="Enter destination" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-calendar-alt"></i> Date &amp; Time</label>
+<input class="form-control" id="onewayDateTime" required="" type="datetime-local"/>
+</div>
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-users"></i> Passengers</label>
+<input class="form-control" id="onewayPassengers" max="50" min="1" placeholder="Number of people" required="" type="number"/>
+</div>
+<div class="col-12 text-center mt-3">
+<button class="btn btn-primary" id="onewayCheckBtn" type="button">
+<i class="fas fa-calculator"></i> Continue
+                    </button>
+</div>
+</div>
+</div>
+<!-- Round Trip Form -->
+<div class="form-section" id="roundtripForm">
+<div class="row g-3">
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-map-marker-alt"></i> From</label>
+<input class="form-control location-input" id="roundtripPickup" placeholder="Enter starting location" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-flag-checkered"></i> To</label>
+<input class="form-control location-input" id="roundtripDrop" placeholder="Enter destination" required="" type="text"/>
+</div>
+<div class="col-12" id="intermediateStops"></div>
+<div class="col-12">
+<button class="add-stop-btn btn btn-outline-primary btn-sm" id="addStopBtn" type="button">
+<i class="fas fa-plus-circle"></i> Add Stop
+                    </button>
+</div>
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-calendar-alt"></i> Pickup Date &amp; Time</label>
+<input class="form-control" id="roundtripPickupDateTime" required="" type="datetime-local"/>
+</div>
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-calendar-check"></i> Return Date &amp; Time</label>
+<input class="form-control" id="roundtripReturnDateTime" required="" type="datetime-local"/>
+</div>
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-users"></i> Passengers</label>
+<input class="form-control" id="roundtripPassengers" max="50" min="1" required="" type="number"/>
+</div>
+<div class="col-12 text-center mt-3">
+<button class="btn btn-primary" id="roundtripCheckBtn" type="button">
+<i class="fas fa-calculator"></i> Continue
+                    </button>
+</div>
+</div>
+</div>
+<!-- Local Trip Form -->
+<div class="form-section" id="localForm">
+<div class="local-package-selector mb-3 d-flex flex-wrap gap-2">
+<div class="package-option active p-2 border" data-package="8hrs">
+<div class="package-header fw-semibold">8 Hours</div>
+<div class="package-detail small-muted">Free 80 KM</div>
+</div>
+<div class="package-option p-2 border" data-package="10hrs">
+<div class="package-header fw-semibold">10 Hours</div>
+<div class="package-detail small-muted">Free 100 KM</div>
+</div>
+<div class="package-option p-2 border" data-package="12hrs">
+<div class="package-header fw-semibold">12 Hours</div>
+<div class="package-detail small-muted">Free 120 KM</div>
+</div>
+</div>
+<div class="row g-3">
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-map-marker-alt"></i> Pickup</label>
+<input class="form-control location-input" id="localPickup" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-calendar-alt"></i> Date &amp; Time</label>
+<input class="form-control" id="localDateTime" required="" type="datetime-local"/>
+</div>
+<div class="col-md-6">
+<label class="form-label"><i class="fas fa-users"></i> Passengers</label>
+<input class="form-control" id="localPassengers" max="50" min="1" required="" type="number"/>
+</div>
+<div class="col-12 text-center mt-3">
+<button class="btn btn-primary" id="localCheckBtn" type="button">
+<i class="fas fa-calculator"></i> Continue
+                    </button>
+</div>
+</div>
+</div>
+<!-- Loading Spinner -->
+<div class="loading-spinner text-center my-3" id="loadingSpinner">
+<i class="fas fa-spinner fa-spin fa-3x text-primary"></i>
+<p class="small-muted">Preparing booking options...</p>
+</div>
+<!-- Vehicle Selection -->
+<div class="vehicle-tariff-section" id="vehicleTariffSection">
+<h5 class="text-center mb-3">Choose Vehicle for Online Booking</h5>
+<div class="vehicle-tariff-grid" id="vehicleTariffGrid"></div>
+<div class="text-center small-muted text-danger mt-2" id="paxWarning"></div>
+<!-- Traveller info (shown only for local trips) -->
+<div class="text-center small-muted mt-3" id="travellerNote">
+<i class="fas fa-info-circle text-primary"></i>
+                  For <b>Tempo Traveller</b> bookings, kindly call us at
+                  <a class="text-decoration-none fw-semibold" href="tel:+919500530043">95005 30043</a>.
+                </div>
+<div class="extra-charges-note mt-3 text-center small-muted">
+<i class="fas fa-info-circle"></i> Note: Tolls, parking &amp; permits are extra
+                </div>
+</div>
+<!-- Customer Info Page -->
+<div id="customerInfoPage">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<button class="btn-back" id="backToVehiclesBtn"><i class="fas fa-arrow-left"></i> Back</button>
+<h5 class="mb-0">Your Details</h5>
+<div class="booking-spacer"></div>
+</div>
+<p class="text-center small-muted mb-4">Please provide your name and contact number to continue.</p>
+<div class="row g-3">
+<div class="col-md-6 mx-auto">
+<label class="form-label"><i class="fas fa-user"></i> Full Name</label>
+<input class="form-control" id="customerName" placeholder="Enter your full name" required="" type="text"/>
+</div>
+<div class="col-md-6 mx-auto">
+<label class="form-label"><i class="fas fa-phone"></i> Phone Number</label>
+<input class="form-control" id="customerPhone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required="" type="tel"/>
+</div>
+</div>
+<div class="text-center mt-4">
+<button class="btn btn-success btn-lg w-100" id="customerNextBtn" type="button">Continue to Booking Summary</button>
+</div>
+</div>
+<!-- Booking Preview -->
+<div id="bookingPreviewSection">
+<div class="d-flex justify-content-between align-items-center mb-3">
+<button class="btn-back" id="backToCustomerBtn"><i class="fas fa-arrow-left"></i> Back</button>
+<h5 class="mb-0">Booking Summary</h5>
+<div class="booking-spacer"></div>
+</div>
+<div class="summary-box border p-3 mb-3">
+<p class="mb-2" id="summaryTripDetails"></p>
+<p class="fw-bold mb-1" id="summaryVehicle"></p>
+<p class="text-primary fw-semibold mb-0" id="summaryBasePrice"></p>
+</div>
+<!-- Fare Breakdown -->
+<div id="fareBreakdownBox">
+<!-- <h6 class="mb-2">Note</h6> -->
+<pre id="fareBreakdownText"></pre>
+</div>
+<!-- Terms & Conditions -->
+<div class="border p-3 mb-3 bg-light small-muted" id="termsBox">
+<h6 class="mb-2"><i class="fas fa-info-circle text-primary"></i> Terms &amp; Conditions</h6>
+<ul class="mb-0 ps-3" id="termsList"></ul>
+</div>
+<!-- Add-ons -->
+<h6 class="mb-2">Add Extra Services (Optional)</h6>
+<div class="addon-options border p-3 mb-3">
+<div class="form-check">
+<input class="form-check-input addon-checkbox" data-price="400" id="addonLuggage" type="checkbox"/>
+<label class="form-check-label" for="addonLuggage">Cab with Luggage Carrier (+ ₹400)</label>
+</div>
+<div class="form-check">
+<input class="form-check-input addon-checkbox" data-price="249" id="addonNewCar" type="checkbox"/>
+<label class="form-check-label" for="addonNewCar">New Car Promise (2022-2025 Model) (+ ₹249)</label>
+</div>
+</div>
+<div class="fare-preview text-center mb-2">
+<h5>Total Fare: <span class="text-success fw-bold" id="totalFare">₹0</span></h5>
+</div>
+<div class="text-center small-muted mb-3">Tolls, Parking &amp; Permits are extra</div>
+<!-- TWO MAIN BUTTONS: WHATSAPP + PAY ONLINE -->
+<div class="d-flex flex-column flex-md-row gap-2 mb-3">
+<button class="btn btn-success btn-lg w-100" id="finalProceedBtn" type="button">
+<i class="fab fa-whatsapp"></i> Send Booking on WhatsApp
+                  </button>
+<button class="btn btn-primary btn-lg w-100" id="payOnlineBtn" type="button">
+                    Pay Online
+                  </button>
+</div>
+<!-- Payment Options (shown AFTER Pay Online is clicked) -->
+<div class="border p-3 mb-3" id="paymentOptionsSection">
+<h6 class="mb-2">Choose Payment Option</h6>
+<div class="form-check mb-2">
+<input class="form-check-input" id="payAdvance" name="paymentOption" type="radio" value="advance"/>
+<label class="form-check-label" for="payAdvance">
+                      Pay Advance (10% of Total Fare)
+                    </label>
+</div>
+<div class="form-check mb-3">
+<input class="form-check-input" id="payFull" name="paymentOption" type="radio" value="full"/>
+<label class="form-check-label" for="payFull">
+                      Pay Full Amount
+                    </label>
+</div>
+<button class="btn btn-dark btn-lg w-100" id="payNowBtn" type="button">
+                    Pay Now
+                  </button>
+</div>
+</div>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section aria-label="Prayaan Cabs premium travel services" class="home-premium-hero">
+<div aria-hidden="true" class="home-hero-backdrop"></div>
+<div class="container position-relative">
+<div class="row align-items-center g-4 g-xl-5">
+<div class="col-lg-6">
+<div class="home-hero-copy reveal">
+<span class="hero-kicker"><i class="bi bi-stars"></i> Premium cab service from Tiruppur</span>
+<h1>Business-class comfort for every road ahead.</h1>
+<p>Professional cabs for airport transfers, outstation journeys, corporate travel and carefully planned South India tours.</p>
+<div class="home-hero-actions">
+<a class="btn-main" href="#booking"><i class="bi bi-car-front-fill"></i> Book Online</a>
+<a class="btn-ghost hero-ghost" href="tour-packages.html"><i class="bi bi-luggage"></i> Explore Tour Packages</a>
+</div>
+<div aria-label="Service highlights" class="home-hero-trust">
+<span><i class="bi bi-check2-circle"></i> Transparent fare flow</span>
+<span><i class="bi bi-check2-circle"></i> Professional drivers</span>
+<span><i class="bi bi-check2-circle"></i> 24/7 booking support</span>
+</div>
+</div>
+</div>
+<div class="col-lg-6">
+<div class="home-hero-media reveal delay">
+<img alt="Prayaan Cabs premium vehicle fleet" fetchpriority="high" src="../images/flota.jpg"/>
+<div class="hero-media-shade"></div>
+<div class="hero-media-card">
+<span>Prayaan Cabs</span>
+<strong>Ride with confidence.</strong>
+<small>Airport · Outstation · Corporate · Tours</small>
+</div>
+<div class="hero-floating-badge hero-badge-top"><i class="bi bi-shield-check"></i><span><strong>Reliable</strong><small>Travel support</small></span></div>
+<div class="hero-floating-badge hero-badge-bottom"><i class="bi bi-headset"></i><span><strong>24/7</strong><small>Booking assistance</small></span></div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="section-shell intro-band">
+<div class="container">
+<div class="row g-4">
+<div class="col-md-4 reveal"><div class="value-card"><i class="bi bi-clock-history"></i><h3>On-time planning</h3><p>Airport, railway, corporate and family trips handled with clear pickup timing.</p></div></div>
+<div class="col-md-4 reveal"><div class="value-card"><i class="bi bi-currency-rupee"></i><h3>Transparent booking</h3><p>View suitable vehicle options and clear fare details before you confirm.</p></div></div>
+<div class="col-md-4 reveal"><div class="value-card"><i class="bi bi-map"></i><h3>Tour-ready routes</h3><p>Popular hill stations, pilgrimages and Kerala escapes from Tiruppur.</p></div></div>
+</div>
+</div>
+</section>
+<section class="section-shell package-showcase" id="tour-packages-preview">
+<div class="container">
+<div class="section-heading reveal">
+<span class="section-eyebrow">Tour Packages</span>
+<h2>Popular tour plans from Tiruppur</h2>
+<p>Short temple visits, hill station weekends and 7-day family vacation routes, organised with professional cab support.</p>
+</div>
+<div class="row g-4">
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#isha-marudhamalai">
+<img alt="Isha + Marudhamalai" loading="lazy" src="../images/isha.webp"/>
+<div>
+<span>1 Day</span>
+<h3>Isha + Marudhamalai</h3>
+<p>Visit Perur Patteswarar Temple, Isha Yoga Center, and Marudhamalai.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#ooty">
+<img alt="Ooty" loading="lazy" src="../images/ooty.webp"/>
+<div>
+<span>1 Day</span>
+<h3>Ooty</h3>
+<p>Doddabetta Peak, Ooty Lake, Botanical Garden, Rose Garden, Tea Factory and Chocolate Museum.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#ooty-2d">
+<img alt="Ooty" loading="lazy" src="../images/ooty.webp"/>
+<div>
+<span>2 Days / 1 Night</span>
+<h3>Ooty</h3>
+<p>Tiruppur to Ooty, Doddabetta Peak, Tea Factory, Botanical Garden. Stay at Ooty.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#munnar-2d">
+<img alt="Munnar" loading="lazy" src="../images/munnar.webp"/>
+<div>
+<span>2 Days / 1 Night</span>
+<h3>Munnar</h3>
+<p>Tiruppur to Munnar, Chinnar Wildlife Sanctuary, Lakkam Waterfalls, Eravikulam National Park. Stay at Munnar.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#ooty-3d">
+<img alt="Ooty" loading="lazy" src="../images/ooty.webp"/>
+<div>
+<span>3 Days / 2 Nights</span>
+<h3>Ooty</h3>
+<p>Tiruppur to Ooty, Doddabetta Peak, Tea Factory, Botanical Garden. Stay at Ooty.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#mysore-coorg-3d">
+<img alt="Mysore + Coorg" loading="lazy" src="../images/coorg.webp"/>
+<div>
+<span>3 Days / 2 Nights</span>
+<h3>Mysore + Coorg</h3>
+<p>Dubare Elephant Camp, Golden Temple and Nisargadhama Forest.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#ooty-mysore-4d">
+<img alt="Ooty + Mysore" loading="lazy" src="../images/mysore.webp"/>
+<div>
+<span>4 Days / 3 Nights</span>
+<h3>Ooty + Mysore</h3>
+<p>Tiruppur to Coonoor, Sims Park, Dolphin's Nose, Lamb's Rock, Ooty and Tea Garden. Stay at Ooty.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#munnarthekkady-4d">
+<img alt="Munnar + Thekkady" loading="lazy" src="../images/thekkady.webp"/>
+<div>
+<span>4 Days / 3 Nights</span>
+<h3>Munnar + Thekkady</h3>
+<p>Tiruppur to Munnar, sightseeing at Lakkam Waterfalls and Eravikulam National Park. Stay at Munnar.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#ooty-kodaikanal-5d">
+<img alt="Ooty + Kodaikanal" loading="lazy" src="../images/ooty-kodaikanal.webp"/>
+<div>
+<span>5 Days / 4 Nights</span>
+<h3>Ooty + Kodaikanal</h3>
+<p>Tiruppur to Coonoor and Ooty. Visit Sim’s Park, Lamb’s Rock, Dolphin’s Nose, Tea Gardens, then transfer to Ooty and check-in. Stay at Ooty.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#ooty-coorg-mysore-bangalore-6d">
+<img alt="Ooty + Coorg + Mysore + Bangalore" loading="lazy" src="../images/bangalore.webp"/>
+<div>
+<span>6 Days / 5 Nights</span>
+<h3>Ooty + Coorg + Mysore + Bangalore</h3>
+<p>Tiruppur to Ooty via Coonoor sightseeing. Stay at Ooty.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#ooty-kodaikanal-munnar-7d">
+<img alt="Ooty + Kodaikanal + Munnar" loading="lazy" src="../images/munnar.webp"/>
+<div>
+<span>7 Days / 6 Nights</span>
+<h3>Ooty + Kodaikanal + Munnar</h3>
+<p>Tiruppur pickup, Coonoor sightseeing and transfer to Ooty. Stay at Ooty.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+<div class="col-xl-3 col-md-6">
+<a class="package-mini-card reveal" href="tour-packages.html#munnar-thekkady-varkala-alleppey-kovalam-7d">
+<img alt="Munnar + Thekkady + Varkala + Alleppey + Kovalam" loading="lazy" src="../images/kovalam.webp"/>
+<div>
+<span>7 Days / 6 Nights</span>
+<h3>Munnar + Thekkady + Varkala + Alleppey + Kovalam</h3>
+<p>Tiruppur to Munnar. Scenic drive and check-in. Stay at Munnar.</p>
+<b>View Itinerary <i class="bi bi-arrow-up-right"></i></b>
+</div>
+</a>
+</div>
+</div>
+<div class="text-center mt-5 reveal">
+<a class="btn-main" href="tour-packages.html">View All 45 Tour Packages <i class="bi bi-arrow-right"></i></a>
+<p class="cross-location-note">Starting your journey from another city? Explore tour packages from <a href="../tour-packages.html">Coimbatore</a>, <a href="../mettupalayam/tour-packages.html">Mettupalayam</a>, <a href="../pollachi/tour-packages.html">Pollachi</a> or <a href="../palakkad/tour-packages.html">Palakkad</a>.</p>
+</div>
+</div>
+</section>
+<section class="section-shell service-split">
+<div class="container">
+<div class="row align-items-center g-5">
+<div class="col-lg-5 reveal">
+<span class="section-eyebrow">Travel Operations</span>
+<h2>One brand for cabs, corporate movements and family tour planning.</h2>
+<p>Book regular rides online, plan corporate movements, or choose a tour package with direct support from the Prayaan Cabs team.</p>
+</div>
+<div class="col-lg-7">
+<div class="service-grid-mini">
+<a class="service-chip reveal" href="services.html"><i class="bi bi-signpost-split"></i><span style="color:var(--muted)">Outstation Cabs</span></a>
+<a class="service-chip reveal" href="services.html"><i class="bi bi-airplane"></i><span style="color:var(--muted)">Airport Transfers</span></a>
+<a class="service-chip reveal" href="services.html"><i class="bi bi-building-check"></i><span style="color:var(--muted)">Corporate Travel</span></a>
+<a class="service-chip reveal" href="tour-packages.html"><i class="bi bi-luggage"></i><span style="color:var(--muted)">Tour Packages</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<iframe class="sheet-frame" name="hiddenSheetFrame"></iframe>
+<form action="https://script.google.com/macros/s/AKfycbzE7Xai27jt42c85uGZYW7-g3daHC3Ahb3gdOUx7zOWoKFb7fTLiXKtYyAfP8vfesH3/exec" class="sheet-form" id="sheetForm" method="POST" target="hiddenSheetFrame">
+<input id="sheet_name" name="name" type="hidden"/>
+<input id="sheet_phone" name="phone" type="hidden"/>
+<input id="sheet_tripType" name="tripType" type="hidden"/>
+<input id="sheet_pickup" name="pickup" type="hidden"/>
+<input id="sheet_intermediate" name="intermediate" type="hidden"/>
+<input id="sheet_drop" name="drop" type="hidden"/>
+<input id="sheet_days" name="days" type="hidden"/>
+<input id="sheet_kmLimit" name="kmLimit" type="hidden"/>
+<input id="sheet_pickupDateTime" name="pickupDateTime" type="hidden"/>
+<input id="sheet_returnDateTime" name="returnDateTime" type="hidden"/>
+<input id="sheet_vehicle" name="vehicle" type="hidden"/>
+<input id="sheet_baseFare" name="baseFare" type="hidden"/>
+<input id="sheet_gst" name="gst" type="hidden"/>
+<input id="sheet_addons" name="addons" type="hidden"/>
+<input id="sheet_totalFare" name="totalFare" type="hidden"/>
+<input id="sheet_paymentType" name="paymentType" type="hidden"/>
+<input id="sheet_paymentAmount" name="paymentAmount" type="hidden"/>
+<input id="sheet_paymentStatus" name="paymentStatus" type="hidden"/>
+<input id="sheet_paymentId" name="paymentId" type="hidden"/>
+</form>
+<div aria-hidden="true" class="modal fade" id="previewModal" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered">
+<div class="modal-content preview-modal">
+<div class="modal-header">
+<h5 class="modal-title">Confirm Your Enquiry</h5>
+<button aria-label="Close" class="btn-close" data-bs-dismiss="modal" type="button"></button>
+</div>
+<div class="modal-body" id="previewContent"></div>
+<div class="modal-footer">
+<button class="modal-cancel" data-bs-dismiss="modal" type="button">Edit</button>
+<button class="modal-send" id="sendWhatsapp" type="button">Send to WhatsApp</button>
+</div>
+</div>
+</div>
+</div>
+<div id="site-footer"></div><script src="../assets/js/footer.js?v=12.18.5"></script>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 <script src="../assets/js/main.js?v=12.18.2"></script>
-<script src="assets/js/packages-data.js"></script>
-<script src="assets/js/enquiry.js"></script>
-</body></html>
+<script src="../assets/js/enquiry.js"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBC6yIwGEbnc5IM_Fpa8M-CrZsnUt83BPQ&amp;libraries=places"></script>
+<script src="../assets/js/booking.js?v=12.18.5"></script>
+<script src="../assets/js/vehicle-ui.js?v=8.0"></script>
+</body>
+</html>

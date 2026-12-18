@@ -1,0 +1,52 @@
+/* Four-action mobile navigation; desktop retains its two floating contact actions. */
+@media(min-width:992px){
+  body>.bottom-contact-bar .quick-mobile-only{display:none!important}
+  body>.bottom-contact-bar .quick-call{order:0;background:#0d2944!important;color:#fff!important}
+  body>.bottom-contact-bar .quick-whatsapp{order:1;background:#138b60!important;color:#fff!important}
+}
+@media(max-width:991.98px){
+  html{scroll-padding-bottom:calc(72px + env(safe-area-inset-bottom,0px))}
+  body>.bottom-contact-bar{
+    position:fixed!important;inset:auto 0 var(--contact-viewport-offset,0px) 0!important;
+    z-index:1035!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;
+    gap:0!important;width:100%!important;max-width:none!important;
+    margin:0!important;padding:0 env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)!important;
+    box-sizing:border-box!important;overflow:visible!important;
+    background:#f7fafc!important;border:0!important;border-top:1px solid #ccd9e4!important;
+    box-shadow:0 -6px 20px rgba(11,33,54,.12)!important;
+    transform:none!important;opacity:1!important;visibility:visible!important;
+  }
+  body>.bottom-contact-bar :is(a,button){
+    display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;
+    width:100%!important;min-width:0!important;height:62px!important;min-height:62px!important;
+    padding:6px 2px!important;margin:0!important;gap:5px!important;
+    color:#203f5b!important;background:transparent!important;border:0!important;box-shadow:none!important;
+    transform:none!important;white-space:nowrap!important;cursor:pointer;
+    font-family:inherit!important;font-size:11px!important;line-height:1.2!important;text-decoration:none!important;
+  }
+  body>.bottom-contact-bar :is(a,button):not(:last-child){border-right:1px solid #e0e8ef!important}
+  body>.bottom-contact-bar :is(a,button) span{
+    display:inline!important;color:#304b63!important;font-size:11px!important;line-height:1.15!important;font-weight:600!important;
+  }
+  body>.bottom-contact-bar :is(a,button) i{color:#254965!important;font-size:22px!important;line-height:1!important}
+  body>.bottom-contact-bar .quick-whatsapp i{color:#197b5d!important}
+  body>.bottom-contact-bar .quick-menu[aria-expanded=true]{
+    background:#e2edf5!important;box-shadow:inset 0 2px #d8aa58!important;
+  }
+  body>.bottom-contact-bar :is(a,button):focus-visible{outline:2px solid #306f9a!important;outline-offset:-3px!important}
+  body>.bottom-contact-bar :is(a,button):active{background:#e4edf4!important}
+  body.modal-open>.bottom-contact-bar{visibility:hidden!important;pointer-events:none}
+  .site-footer{padding-bottom:calc(100px + env(safe-area-inset-bottom,0px))!important}
+}
+@media(max-width:375px){
+  body>.bottom-contact-bar :is(a,button){height:58px!important;min-height:58px!important;gap:5px!important}
+  body>.bottom-contact-bar :is(a,button) span{font-size:10px!important}
+  body>.bottom-contact-bar :is(a,button) i{font-size:20px!important}
+}
+/* Embedded navigation icons do not depend on the external icon-font CDN. */
+body>.bottom-contact-bar .quick-icon{display:block;flex:none;width:21px;height:21px;color:inherit}
+@media(max-width:991.98px){
+  body>.bottom-contact-bar .quick-icon{width:22px;height:22px;color:#254965}
+  body>.bottom-contact-bar .quick-whatsapp .quick-icon{color:#197b5d}
+}
+@media(max-width:375px){body>.bottom-contact-bar .quick-icon{width:20px;height:20px}}

@@ -21,52 +21,52 @@
      /* ====== Data & State ====== */
      const vehiclePricing = {
        oneway: {
-         'Swift Dzire / Toyota Etios': { perKm: 15, icon: 'fa-car', image: 'images/sedan.png', category: 'Sedan' },
-         'Mahindra Xylo / Ertiga / Marazzo': { perKm: 20, icon: 'fa-car-side', image: 'images/ertiga.png', category: 'SUV' },
-         'Innova': { perKm: 22, icon: 'fa-shuttle-van', image: 'images/innova.png', category: 'MPV' },
-         'Innova Crysta (6+1)': { perKm: 26, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' },
-         'Innova Crysta (7+1)': { perKm: 26, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' }
+         'Swift Dzire / Toyota Etios': { perKm: 15, icon: 'fa-car', image: '/images/sedan.png', category: 'Sedan' },
+         'Mahindra Xylo / Ertiga / Marazzo': { perKm: 20, icon: 'fa-car-side', image: '/images/ertiga.png', category: 'SUV' },
+         'Innova': { perKm: 22, icon: 'fa-shuttle-van', image: '/images/innova.png', category: 'MPV' },
+         'Innova Crysta (6+1)': { perKm: 26, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' },
+         'Innova Crysta (7+1)': { perKm: 26, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' }
        },
        roundtrip: {
-         'Swift Dzire / Toyota Etios': { dayRent: 2200, perKm: 13, icon: 'fa-car', image: 'images/sedan.png', category: 'Sedan' },
-         'Mahindra Xylo / Ertiga':     { dayRent: 2400, perKm: 14, icon: 'fa-car-side', image: 'images/xuv.png', category: 'SUV' },
-         'Innova':                     { dayRent: 3000, perKm: 15, icon: 'fa-shuttle-van', image: 'images/innova.png', category: 'MPV' },
-         'Innova Crysta (6+1)':        { dayRent: 3500, perKm: 18, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' },
-         'Innova Crysta (7+1)':        { dayRent: 3500, perKm: 18, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' },
-         'Traveller':                  { dayRent: 4200, perKm: 21, icon: 'fa-bus', image: 'images/tempo.png', category: '12/14-seater TT' }
+         'Swift Dzire / Toyota Etios': { dayRent: 2200, perKm: 13, icon: 'fa-car', image: '/images/sedan.png', category: 'Sedan' },
+         'Mahindra Xylo / Ertiga':     { dayRent: 2400, perKm: 14, icon: 'fa-car-side', image: '/images/xuv.png', category: 'SUV' },
+         'Innova':                     { dayRent: 3000, perKm: 15, icon: 'fa-shuttle-van', image: '/images/innova.png', category: 'MPV' },
+         'Innova Crysta (6+1)':        { dayRent: 3500, perKm: 18, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' },
+         'Innova Crysta (7+1)':        { dayRent: 3500, perKm: 18, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' },
+         'Traveller':                  { dayRent: 4200, perKm: 21, icon: 'fa-bus', image: '/images/tempo.png', category: '12/14-seater TT' }
        },
        local: {
          '4hrs': {
-           'Swift Dzire or equivalent':         { packageRate: 1450, freeKm: 40, extraPerKm: 14, extraHour: 380, icon: 'fa-car', image: 'images/sedan.png', category: 'Sedan' },
-           'Ertiga':        { packageRate: 1720, freeKm: 40, extraPerKm: 17, extraHour: 430, icon: 'fa-car', image: 'images/ertiga.png', category: 'MPV' },
-           'Innova':              { packageRate: 2200, freeKm: 40, extraPerKm: 18, extraHour: 480, icon: 'fa-shuttle-van', image: 'images/innova.png', category: 'MPV' },
-           'Innova Crysta (6+1)': { packageRate: 2500, freeKm: 40, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' },
-           'Innova Crysta (7+1)': { packageRate: 2500, freeKm: 40, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' },
-           'Traveller':           { packageRate: 3000, freeKm: 40, extraPerKm: 19, extraHour: 450, icon: 'fa-bus', image: 'images/tempo.png', category: '12/14-seater TT' }
+           'Swift Dzire or equivalent':         { packageRate: 1450, freeKm: 40, extraPerKm: 14, extraHour: 380, icon: 'fa-car', image: '/images/sedan.png', category: 'Sedan' },
+           'Ertiga':        { packageRate: 1720, freeKm: 40, extraPerKm: 17, extraHour: 430, icon: 'fa-car', image: '/images/ertiga.png', category: 'MPV' },
+           'Innova':              { packageRate: 2200, freeKm: 40, extraPerKm: 18, extraHour: 480, icon: 'fa-shuttle-van', image: '/images/innova.png', category: 'MPV' },
+           'Innova Crysta (6+1)': { packageRate: 2500, freeKm: 40, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' },
+           'Innova Crysta (7+1)': { packageRate: 2500, freeKm: 40, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' },
+           'Traveller':           { packageRate: 3000, freeKm: 40, extraPerKm: 19, extraHour: 450, icon: 'fa-bus', image: '/images/tempo.png', category: '12/14-seater TT' }
          },
          '8hrs': {
-           'Swift Dzire or equivalent':         { packageRate: 2880, freeKm: 80, extraPerKm: 14, extraHour: 350, icon: 'fa-car', image: 'images/sedan.png', category: 'Sedan' },
-           'Ertiga':        { packageRate: 3440, freeKm: 80, extraPerKm: 17, extraHour: 430, icon: 'fa-car', image: 'images/ertiga.png', category: 'MPV' },
-           'Innova':              { packageRate: 3840, freeKm: 80, extraPerKm: 18, extraHour: 480, icon: 'fa-shuttle-van', image: 'images/innova.png', category: 'MPV' },
-           'Innova Crysta (6+1)': { packageRate: 4640, freeKm: 80, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' },
-           'Innova Crysta (7+1)': { packageRate: 4640, freeKm: 80, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' },
-           'Traveller':           { packageRate: 4800, freeKm: 80, extraPerKm: 19, extraHour: 500, icon: 'fa-bus', image: 'images/tempo.png', category: '12/14-seater TT' }
+           'Swift Dzire or equivalent':         { packageRate: 2880, freeKm: 80, extraPerKm: 14, extraHour: 350, icon: 'fa-car', image: '/images/sedan.png', category: 'Sedan' },
+           'Ertiga':        { packageRate: 3440, freeKm: 80, extraPerKm: 17, extraHour: 430, icon: 'fa-car', image: '/images/ertiga.png', category: 'MPV' },
+           'Innova':              { packageRate: 3840, freeKm: 80, extraPerKm: 18, extraHour: 480, icon: 'fa-shuttle-van', image: '/images/innova.png', category: 'MPV' },
+           'Innova Crysta (6+1)': { packageRate: 4640, freeKm: 80, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' },
+           'Innova Crysta (7+1)': { packageRate: 4640, freeKm: 80, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' },
+           'Traveller':           { packageRate: 4800, freeKm: 80, extraPerKm: 19, extraHour: 500, icon: 'fa-bus', image: '/images/tempo.png', category: '12/14-seater TT' }
          },
          '10hrs': {
-           'Swift Dzire or equivalent':         { packageRate: 3600, freeKm: 100, extraPerKm: 14, extraHour: 360, icon: 'fa-car', image: 'images/sedan.png', category: 'Sedan' },
-           'Ertiga':        { packageRate: 4300, freeKm: 100, extraPerKm: 17, extraHour: 430, icon: 'fa-car', image: 'images/ertiga.png', category: 'MPV' },
-           'Innova':              { packageRate: 4800, freeKm: 100, extraPerKm: 18, extraHour: 480, icon: 'fa-shuttle-van', image: 'images/innova.png', category: 'MPV' },
-           'Innova Crysta (6+1)': { packageRate: 5800, freeKm: 100, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' },
-           'Innova Crysta (7+1)': { packageRate: 5800, freeKm: 100, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' },
-           'Traveller':           { packageRate: 5300, freeKm: 100, extraPerKm: 19, extraHour: 500, icon: 'fa-bus', image: 'images/tempo.png', category: '12/14-seater TT' }
+           'Swift Dzire or equivalent':         { packageRate: 3600, freeKm: 100, extraPerKm: 14, extraHour: 360, icon: 'fa-car', image: '/images/sedan.png', category: 'Sedan' },
+           'Ertiga':        { packageRate: 4300, freeKm: 100, extraPerKm: 17, extraHour: 430, icon: 'fa-car', image: '/images/ertiga.png', category: 'MPV' },
+           'Innova':              { packageRate: 4800, freeKm: 100, extraPerKm: 18, extraHour: 480, icon: 'fa-shuttle-van', image: '/images/innova.png', category: 'MPV' },
+           'Innova Crysta (6+1)': { packageRate: 5800, freeKm: 100, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' },
+           'Innova Crysta (7+1)': { packageRate: 5800, freeKm: 100, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' },
+           'Traveller':           { packageRate: 5300, freeKm: 100, extraPerKm: 19, extraHour: 500, icon: 'fa-bus', image: '/images/tempo.png', category: '12/14-seater TT' }
          },
          '12hrs': {
-           'Swift Dzire or equivalent':         { packageRate: 4320, freeKm: 120, extraPerKm: 14, extraHour: 360, icon: 'fa-car', image: 'images/sedan.png', category: 'Sedan' },
-           'Ertiga':        { packageRate: 5160, freeKm: 120, extraPerKm: 17, extraHour: 430, icon: 'fa-car', image: 'images/ertiga.png', category: 'MPV' },
-           'Innova':              { packageRate: 5760, freeKm: 120, extraPerKm: 18, extraHour: 480, icon: 'fa-shuttle-van', image: 'images/innova.png', category: 'MPV' },
-           'Innova Crysta (6+1)': { packageRate: 6960, freeKm: 120, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' },
-           'Innova Crysta (7+1)': { packageRate: 6960, freeKm: 120, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: 'images/crysta.png', category: 'Premium MPV' },
-           'Traveller':           { packageRate: 6000, freeKm: 120, extraPerKm: 19, extraHour: 500, icon: 'fa-bus', image: 'images/tempo.png', category: '12/14-seater TT' }
+           'Swift Dzire or equivalent':         { packageRate: 4320, freeKm: 120, extraPerKm: 14, extraHour: 360, icon: 'fa-car', image: '/images/sedan.png', category: 'Sedan' },
+           'Ertiga':        { packageRate: 5160, freeKm: 120, extraPerKm: 17, extraHour: 430, icon: 'fa-car', image: '/images/ertiga.png', category: 'MPV' },
+           'Innova':              { packageRate: 5760, freeKm: 120, extraPerKm: 18, extraHour: 480, icon: 'fa-shuttle-van', image: '/images/innova.png', category: 'MPV' },
+           'Innova Crysta (6+1)': { packageRate: 6960, freeKm: 120, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' },
+           'Innova Crysta (7+1)': { packageRate: 6960, freeKm: 120, extraPerKm: 22, extraHour: 580, icon: 'fa-van-shuttle', image: '/images/crysta.png', category: 'Premium MPV' },
+           'Traveller':           { packageRate: 6000, freeKm: 120, extraPerKm: 19, extraHour: 500, icon: 'fa-bus', image: '/images/tempo.png', category: '12/14-seater TT' }
          }
        }
      };
@@ -216,10 +216,12 @@
       let totalDistance = 0;
       let days = 1;
 
-      function isCoimbatoreLocation(text){
-        if (!text) return false;
-        return text.toLowerCase().includes('coimbatore');
-      }
+      const bookingCity = document.body.dataset.bookingCity || 'Coimbatore';
+        const bookingState = document.body.dataset.bookingState || 'Tamil Nadu';
+        function isBranchLocation(text){
+          if (!text) return false;
+          return text.toLowerCase().includes(bookingCity.toLowerCase());
+        }
 
       /* -------------------------------
           ONEWAY
@@ -286,10 +288,10 @@
         }
 
         let returnDistance = 0;
-        if (isCoimbatoreLocation(from)) {
-          const coimbatore = "Coimbatore, Tamil Nadu";
+        if (isBranchLocation(from)) {
+          const branchBase = bookingCity + ", " + bookingState;
           try {
-            const resBack = await calculateDistance([to],[coimbatore]);
+            const resBack = await calculateDistance([to],[branchBase]);
             returnDistance = (resBack.rows[0].elements[0].distance.value || 0) / 1000;
           } catch(e){}
         }
@@ -547,7 +549,7 @@ totalDistance = forwardDistance + returnDistance + extraKM;
       card.innerHTML = `
         <div style="min-height:56px;">
           <div class="vehicle-icon-circle-horizontal">
-            <img src="${p.image}" alt="${v}" onerror="this.style.display='none'">
+            <img src="${p.image.replace(/^\/images\//, (document.body.dataset.bookingCity === 'Coimbatore' ? './' : '../') + 'images/')}" alt="${v}" onerror="this.style.display='none'">
           </div>
           <div class="vehicle-name-horizontal">${v}</div>
           <div class="vehicle-category">${p.category||''}</div>
@@ -585,7 +587,7 @@ totalDistance = forwardDistance + returnDistance + extraKM;
       card.innerHTML = `
         <div style="min-height:56px;">
           <div class="vehicle-icon-circle-horizontal">
-            <img src="${p.image}" alt="${v}" onerror="this.style.display='none'">
+            <img src="${p.image.replace(/^\/images\//, (document.body.dataset.bookingCity === 'Coimbatore' ? './' : '../') + 'images/')}" alt="${v}" onerror="this.style.display='none'">
           </div>
           <div class="vehicle-name-horizontal">${v}</div>
           <div class="vehicle-category">${p.category||''}</div>

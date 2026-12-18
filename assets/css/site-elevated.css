@@ -1,0 +1,258 @@
+/* Prayaan Cabs | shared premium visual system.
+   All booking rules, tariffs and checkout controls remain unchanged. */
+:root{
+  --pc-surface:#f0f4f7;
+  --pc-surface-warm:#f5f3ed;
+  --pc-panel:#f9fbfc;
+  --pc-deep:#0c233d;
+  --pc-steel:#284969;
+  --pc-accent:#d8aa58;
+  --pc-line:#d5e0e8;
+  --pc-editorial:Georgia,"Times New Roman",serif;
+}
+body.home-page,body.inner-page{
+  background:var(--pc-surface)!important;
+  color:#172a3d;
+}
+.site-navbar{
+  background:rgba(255,255,255,.98)!important;
+  border-bottom:1px solid #d5e0e8!important;
+  box-shadow:0 5px 24px rgba(12,35,61,.055)!important;
+}
+.site-navbar .brand-logo{width:134px!important;height:48px!important;object-fit:contain}
+.site-navbar .nav-link{letter-spacing:.005em}
+.site-navbar .nav-book-btn,.btn-main{background:linear-gradient(115deg,#0c365a,#0b65ae)!important;border-color:#0b65ae!important}
+.site-mobile-menu{
+  background:linear-gradient(160deg,#f8fbfd,#e8eff5)!important;
+  color:#172a3d!important;
+}
+.site-mobile-menu .offcanvas-header{background:#fff!important;border-bottom:1px solid var(--pc-line)!important}
+.site-mobile-menu .mobile-cta{background:#0e416c!important}
+.site-mobile-menu .mobile-contact-card{background:#e3edf5!important;border-color:#c8d9e7!important}
+.site-mobile-menu .mobile-contact-card a{color:#0e416c!important}
+/* A single perimeter on the booking panel, with no nested frame. */
+.home-page .booking-first-screen .booking-hub-card{
+  padding:0!important;
+  background:rgba(8,26,45,.61)!important;
+  border:1px solid rgba(180,212,242,.4)!important;
+  box-shadow:0 18px 45px rgba(0,15,32,.22)!important;
+}
+.home-page .booking-first-screen .booking-hub-card::before,
+.home-page .booking-first-screen .booking-hub-card::after,
+.home-page .booking-first-screen .booking-form-card::before,
+.home-page .booking-first-screen .booking-form-card::after{content:none!important;display:none!important}
+.home-page .booking-first-screen .booking-form-card,
+.home-page .booking-first-screen #onlinePanel{
+  background:transparent!important;border:0!important;outline:0!important;box-shadow:none!important;
+}
+.home-page .booking-first-screen .booking-form-card{padding:24px!important}
+.home-page .booking-first-screen .trip-type-selector-horizontal,
+.home-page .booking-first-screen .local-package-selector{background:rgba(115,163,208,.10)!important}
+.home-page .booking-first-screen .trip-type-btn-horizontal.active,
+.home-page .booking-first-screen .local-package-selector .package-option.active{
+  background:linear-gradient(115deg,#103b61,#1672bd)!important;
+  box-shadow:inset 0 -3px 0 #d8aa58!important;
+}
+.home-page .booking-first-screen .form-control{
+  background:rgba(12,34,57,.34)!important;border-color:rgba(173,197,221,.4)!important;
+}
+.home-page .booking-first-screen .booking-form-card .btn-primary{
+  background:linear-gradient(115deg,#0c3b69,#1071bf)!important;box-shadow:0 7px 18px rgba(0,16,35,.20)!important;
+}
+/* More editorial headings; functional form and price labels keep the original Inter sizing. */
+.home-page .home-hero-copy h1,
+.inner-page .page-hero h1,
+.inner-page .tour-page-title,
+.fleet-page .fleet-hero h1{
+  font-family:var(--pc-editorial)!important;
+  font-weight:500!important;
+  letter-spacing:-.034em!important;
+  line-height:1.09!important;
+  text-wrap:balance;
+}
+.home-page .home-hero-copy h1{font-size:clamp(2.3rem,5vw,4.55rem)!important}
+.inner-page .page-hero h1,.fleet-page .fleet-hero h1{font-size:clamp(2.3rem,4.1vw,4.1rem)!important}
+.inner-page .tour-page-title{font-size:clamp(2.05rem,3.7vw,3.65rem)!important}
+main .section-heading h2,main .section-header h2,
+.home-page .package-showcase h2,.home-page .service-split h2,
+.fleet-page .fleet-section-heading h2,.page-about .about-layout h2,
+.inner-page .cta-panel h2,.fleet-page .fleet-cta-panel h2{
+  font-family:var(--pc-editorial)!important;font-weight:500!important;letter-spacing:-.027em!important;line-height:1.16!important;
+}
+.home-page .home-premium-hero{
+  background:linear-gradient(132deg,#0b2038,#153752 62%,#244b6b)!important;
+}
+.home-page .hero-kicker{
+  color:#e6c584!important;border:0!important;border-left:2px solid var(--pc-accent)!important;
+  background:rgba(255,255,255,.055)!important;letter-spacing:.08em!important;
+}
+.home-page .home-hero-media{border:1px solid rgba(218,231,243,.35)!important;box-shadow:0 18px 45px rgba(0,12,28,.24)!important}
+.home-page .hero-floating-badge{background:rgba(246,250,253,.96)!important;box-shadow:0 8px 22px rgba(0,12,28,.16)!important}
+.home-page .hero-floating-badge i{color:#315d80!important}
+.home-page .intro-band{
+  background:linear-gradient(145deg,#dce8f1,#edf1f4 58%,#f0ede4)!important;
+}
+.home-page .package-showcase{
+  background:linear-gradient(180deg,#f0f4f7,#e7eef4)!important;
+}
+.home-page .service-split{
+  background:radial-gradient(ellipse at 98% 5%,rgba(153,192,219,.16),transparent 48%),linear-gradient(128deg,#0d243b,#233f5c)!important;
+}
+.home-page .service-chip{background:rgba(238,246,252,.09)!important;border-color:rgba(218,231,243,.22)!important}
+.home-page .service-chip i{background:rgba(238,246,252,.10)!important;color:#e4c17f!important}
+/* Soft tinted canvases, considered photography, and sharper cards instead of uninterrupted white. */
+body.inner-page main>section.section-shell{
+  background:linear-gradient(145deg,#edf3f7,#e3eaf0)!important;
+}
+body.inner-page main>section.section-shell:nth-of-type(odd){
+  background:linear-gradient(145deg,#f4f2ec,#e9eff4)!important;
+}
+.page-services .page-hero,.page-about .page-hero{
+  background:linear-gradient(105deg,rgba(9,31,53,.96) 0%,rgba(14,46,73,.87) 56%,rgba(13,34,56,.58) 100%),url('../../images/flota.jpg') right 54%/cover no-repeat!important;
+}
+.page-privacy-policy .page-hero,.page-delete-account .page-hero{
+  background:linear-gradient(105deg,#102840,#274b65)!important;
+}
+body.inner-page .page-hero .section-eyebrow,body.inner-page .package-hero .section-eyebrow{color:#e4c480!important;letter-spacing:.1em!important}
+body.inner-page .page-hero .section-eyebrow::before{background:var(--pc-accent)!important}
+body.inner-page .page-hero p,body.inner-page .tour-page-sub{color:#e2ecf4!important}
+body :is(.feature-card,.value-card,.policy-card,.package-mini-card,.fleet-card,.fleet-assurance-card){
+  background:linear-gradient(150deg,#fcfdfe,#f0f4f7)!important;
+  border:1px solid #d3dfe8!important;
+  box-shadow:0 9px 24px rgba(13,35,58,.065)!important;
+}
+body :is(.feature-card,.value-card,.fleet-assurance-card){
+  border-top:2px solid #a8bccc!important;
+}
+body :is(.feature-card,.value-card,.fleet-assurance-card) i{
+  background:#e2ebf2!important;color:#285675!important;
+}
+body :is(.feature-card,.value-card,.fleet-assurance-card) h3,
+body :is(.package-mini-card,.fleet-card) h3{
+  color:#17334b!important;
+}
+body :is(.feature-card,.value-card,.fleet-assurance-card) p{color:#455b71!important}
+body .package-mini-card div{background:linear-gradient(145deg,#f9fbfc,#edf3f6)!important}
+body .package-mini-card span{background:#e4ebf2!important;color:#2e5778!important}
+body .package-mini-card p{color:#4f6375!important}
+body .package-mini-card b{color:#1b527c!important}
+body .about-visual{border:1px solid #cbd9e4!important;box-shadow:0 14px 34px rgba(17,47,77,.12)!important}
+body .metric-row{border-color:#c8d7e2!important}
+body .policy-card{background:#f8fafb!important;box-shadow:0 12px 40px rgba(14,42,69,.08)!important}
+body .cta-panel,body .fleet-cta-panel{
+  background:linear-gradient(128deg,#10273f,#284e6d)!important;
+  border:1px solid rgba(157,189,216,.25)!important;
+}
+body .site-footer{background:linear-gradient(140deg,#0c2339,#142f49 72%,#24435d)!important}
+body .footer-topline{border-color:rgba(217,230,241,.16)!important}
+body .footer-kicker{color:#dfbf7e!important}
+/* Tour pricing: cool tinted surfaces with high-contrast fare table and existing price font sizes. */
+body.tariff-page .tour-page-hero{
+  background:linear-gradient(104deg,rgba(8,29,50,.96),rgba(15,43,68,.82) 58%,rgba(16,44,70,.47)),url('../../images/ooty.webp') center 52%/cover no-repeat!important;
+  padding:48px 0 46px!important;
+}
+body.tariff-page .tour-page-hero .container{text-align:left!important}
+body.tariff-page .tour-layout{background:linear-gradient(140deg,#e3edf4,#f2f1eb 100%)!important;padding-top:22px!important}
+body.tariff-page .package-tabs-container{
+  background:#eef4f7!important;border-color:#c8d8e4!important;box-shadow:0 8px 23px rgba(13,35,58,.06)!important;
+}
+body.tariff-page .package-tab,body.tariff-page .tour-destination-btn{
+  color:#26445d!important;background:#f1f5f8!important;border-color:#cbd9e4!important;
+}
+body.tariff-page .package-tab:hover,body.tariff-page .tour-destination-btn:hover{background:#e2edf5!important;color:#0f4c76!important}
+body.tariff-page .package-tab.active,body.tariff-page .tour-destination-btn.active{
+  background:linear-gradient(110deg,#183b59,#295e82)!important;color:#fff!important;border-color:#295e82!important;box-shadow:inset 0 -3px 0 var(--pc-accent)!important;
+}
+body.tariff-page .package-tab.active small{color:#e2edf6!important}
+body.tariff-page .tour-shell{border-color:#c6d5e1!important;box-shadow:0 16px 40px rgba(12,35,61,.07)!important}
+body.tariff-page .tour-sidebar{background:#e7eff5!important;border-color:#c9d9e5!important}
+body.tariff-page .tour-main{background:#f6f9fb!important}
+body.tariff-page .tour-current-title{color:#163a58!important}
+body.tariff-page .tariff-wrap,body.tariff-page .itinerary-table-wrap{background:#f7fafc!important;border-color:#cbd9e3!important}
+body.tariff-page .tariff-head,body.tariff-page .itinerary-table thead{background:#dde8f0!important}
+body.tariff-page .tariff-table tbody tr:nth-child(even),body.tariff-page .itinerary-table tbody tr:nth-child(even){background:#edf3f7!important}
+body.tariff-page .itinerary-title-bar{background:#1b4161!important}
+body.tariff-page .tour-note{background:#e9eff3!important;border-color:#cbd9e3!important;color:#253d54!important}
+/* Pilgrimage: destination photography in the hero and calm blue-grey browsing surfaces. */
+body.pilgrimage-page .package-hero{
+  background:linear-gradient(100deg,rgba(8,29,50,.97),rgba(15,43,70,.80) 57%,rgba(16,44,70,.45)),url('../../images/thanjavur.webp') center 50%/cover no-repeat!important;
+}
+body.pilgrimage-page .tour-browser-section{background:linear-gradient(145deg,#e5edf3,#f0eee6)!important}
+body.pilgrimage-page .tour-browser-shell{background:transparent!important}
+body.pilgrimage-page .duration-sidebar{
+  background:#e6eef4!important;border-color:#ccdae5!important;box-shadow:0 8px 24px rgba(10,38,65,.05)!important;
+}
+body.pilgrimage-page .tour-results-panel{background:transparent!important;box-shadow:none!important}
+body.pilgrimage-page .tour-mini-card{background:linear-gradient(150deg,#fafcfd,#edf3f6)!important;border-color:#ccd9e4!important}
+body.pilgrimage-page .mini-card-content h3{color:#183b58!important}
+body.pilgrimage-page .mini-route{color:#41617a!important}
+body.pilgrimage-page .quick-enquire-btn{background:linear-gradient(115deg,#173d5e,#286b96)!important;color:#fff!important}
+body.pilgrimage-page .pilgrimage-note{background:#e5edf3!important;border-color:#cbdbe6!important;color:#41566b!important}
+/* Fleet showcase. */
+body.fleet-page .fleet-hero{
+  background:linear-gradient(112deg,rgba(10,31,51,.95),rgba(22,55,81,.90) 55%,rgba(23,53,78,.60)),url('../../images/flota.jpg') center 52%/cover no-repeat!important;
+}
+body.fleet-page .fleet-hero-panel{background:rgba(12,39,64,.68)!important;border-color:rgba(190,213,233,.35)!important}
+body.fleet-page .fleet-jump{background:#e2ecf3!important;border-color:#cad9e4!important}
+body.fleet-page .fleet-section:nth-of-type(even){background:linear-gradient(145deg,#e3ebf1,#edf1f3)!important}
+body.fleet-page .fleet-section:nth-of-type(odd){background:linear-gradient(145deg,#f2f0e9,#eaf0f4)!important}
+body.fleet-page .fleet-assurance,body.fleet-page .fleet-cta{background:linear-gradient(145deg,#e6eef4,#f0eee8)!important}
+/* Mobile editorial proportions, extra-small phones, sharp edges. */
+@media(max-width:991.98px){
+  body.has-quick-nav .site-navbar,body.has-quick-nav .site-navbar.scrolled{min-height:64px!important;padding:7px 0!important}
+  body.has-quick-nav{padding-top:64px!important}
+  body.has-quick-nav .site-navbar .navbar-toggler{display:none!important}
+  body.has-quick-nav .site-navbar .brand-logo{width:127px!important;height:43px!important}
+  html{scroll-padding-top:73px}
+  .fleet-page .fleet-jump{top:64px!important}
+}
+@media(max-width:767.98px){
+  .home-page .booking-first-screen .booking-form-card{padding:12px!important}
+  .home-page .booking-first-screen .booking-hub-card{padding:0!important}
+  .home-page .home-hero-copy h1{font-size:clamp(1.78rem,7.8vw,2.38rem)!important;line-height:1.13!important}
+  .inner-page .page-hero,.fleet-page .fleet-hero{padding:35px 0 38px!important}
+  .inner-page .page-hero h1,.fleet-page .fleet-hero h1{font-size:clamp(1.95rem,8vw,2.62rem)!important;line-height:1.13!important}
+  .inner-page .page-hero p,.fleet-page .fleet-hero p{font-size:.91rem!important;line-height:1.62!important}
+  body.tariff-page .tour-page-hero{padding:32px 0 31px!important}
+  body.tariff-page .tour-page-title{font-size:clamp(1.8rem,7.6vw,2.35rem)!important;line-height:1.15!important}
+  body.tariff-page .tour-page-sub{font-size:.87rem!important;line-height:1.55!important}
+  body.inner-page main>section.section-shell,body.pilgrimage-page .tour-browser-section,
+  body.fleet-page .fleet-section,body.fleet-page .fleet-cta{padding-block:36px!important}
+  main .section-heading h2,main .section-header h2,body.fleet-page .fleet-section-heading h2,
+  .home-page .package-showcase h2,.home-page .service-split h2,.page-about .about-layout h2{
+    font-size:clamp(1.55rem,6.6vw,2.15rem)!important;
+  }
+  body :is(.feature-card,.value-card,.fleet-assurance-card){padding:19px!important}
+  body .package-mini-card div{padding:15px!important}
+  body .fleet-card-body{padding:14px!important}
+  body .fleet-card h3{font-size:1rem!important;line-height:1.35!important}
+  body .fleet-card p{font-size:.82rem!important}
+  body .fleet-card a{font-size:.78rem!important}
+  body .fleet-hero-panel{padding:16px!important}
+  body .cta-panel,body .fleet-cta-panel{padding:22px!important}
+}
+@media(max-width:375px){
+  .home-page .booking-first-screen .booking-form-card{padding:10px!important}
+  .home-page .home-hero-copy h1{font-size:clamp(1.65rem,8vw,1.95rem)!important}
+  .inner-page .page-hero h1,.fleet-page .fleet-hero h1{font-size:1.94rem!important}
+  body.tariff-page .tour-page-title{font-size:1.77rem!important}
+  body .policy-card{padding:16px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .home-page .booking-motion-bg *,.home-page .home-hero-backdrop{animation:none!important}
+}
+/* Prevent Bootstrap's extra-wide service row gutters from expanding the mobile viewport. */
+.site-mobile-menu .mobile-contact-card>span{color:#43637d!important}
+.site-mobile-menu .mobile-contact-card a i{color:#2b688e!important}
+@media(max-width:767.98px){
+  .home-page main{overflow-x:clip}
+  .home-page .service-split>.container>.row{--bs-gutter-x:1.25rem!important;margin-inline:-.625rem!important}
+  .home-page .booking-motion-bg{overflow:hidden!important}
+}
+/* Keep tariff scrolling arrows usable even when the icon-font CDN is unavailable. */
+body.tariff-page .package-tabs-arrows button i{display:none!important}
+body.tariff-page .package-tabs-arrows button::before{
+  content:"";display:block;width:8px;height:8px;border-right:2px solid currentColor;border-top:2px solid currentColor;
+}
+body.tariff-page #scrollLeftBtn::before{transform:rotate(-135deg)}
+body.tariff-page #scrollRightBtn::before{transform:rotate(45deg)}

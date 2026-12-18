@@ -3,6 +3,7 @@
   const packages = window.PRAYAAN_PILGRIMAGE_PACKAGES || [];
   const config = window.PRAYAAN_PILGRIMAGE_CONFIG || {};
   const origin = config.origin || 'Coimbatore';
+  const imagePath = value => String(value || '').replace(/^\/images\//, (origin === 'Coimbatore' ? './' : '../') + 'images/');
   const brand = config.brand || 'Prayaan Cabs';
   const WHATSAPP_NUMBER = '919500530043';
   const byId = id => document.getElementById(id);
@@ -40,7 +41,7 @@
     setText('packageCount',countLabel(filtered.length));
     grid.innerHTML=filtered.map(item=>`
       <article class="tour-mini-card pilgrimage-card" id="${escapeHtml(item.id)}" data-package-id="${escapeHtml(item.id)}" tabindex="-1">
-        <div class="mini-card-image"><img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" onerror="this.onerror=null;this.src='/images/bg.jpg';"><span class="mini-duration">${escapeHtml(item.nights)}</span></div>
+        <div class="mini-card-image"><img src="${escapeHtml(imagePath(item.image))}" alt="${escapeHtml(item.title)}" loading="lazy" onerror="this.onerror=null;this.src='${escapeHtml(imagePath('/images/bg.jpg'))}';"><span class="mini-duration">${escapeHtml(item.nights)}</span></div>
         <div class="mini-card-content">
           <h3>${escapeHtml(item.title)}</h3>
           <p class="mini-route"><i class="bi bi-geo-alt-fill" aria-hidden="true"></i><span>${escapeHtml(item.route)}</span></p>

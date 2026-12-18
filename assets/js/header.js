@@ -9,7 +9,8 @@
   const isTiruppur = path.includes('/tiruppur/');
   const isPalakkad = path.includes('/palakkad/');
   const locationSection = isMettupalayam ? 'mettupalayam' : (isPollachi ? 'pollachi' : (isTiruppur ? 'tiruppur' : (isPalakkad ? 'palakkad' : 'coimbatore')));
-  const sectionBase = locationSection === 'coimbatore' ? '' : `/${locationSection}`;
+  const rootBase = locationSection === 'coimbatore' ? '.' : '..';
+  const sectionBase = '.';
 
   const homeUrl = `${sectionBase}/index.html`;
   const servicesUrl = `${sectionBase}/services.html`;
@@ -17,8 +18,8 @@
   const pilgrimageUrl = `${sectionBase}/pilgrimage-tour-packages.html`;
   const fleetsUrl = `${sectionBase}/our-fleets.html`;
   const aboutUrl = `${sectionBase}/about.html`;
-  const primaryActionUrl = locationSection === 'coimbatore' ? '/index.html#booking' : `${sectionBase}/index.html#enquiry`;
-  const primaryActionLabel = locationSection === 'coimbatore' ? 'Book Online' : 'Enquire Now';
+  const primaryActionUrl = `${sectionBase}/index.html#booking`;
+  const primaryActionLabel = 'Book Online';
   const brandLabel = isMettupalayam ? 'Prayaan Cabs Mettupalayam' : (isPollachi ? 'Prayaan Cabs Pollachi' : (isTiruppur ? 'Prayaan Cabs Tiruppur' : (isPalakkad ? 'Prayaan Cabs Palakkad' : 'Prayaan Cabs')));
 
   const active = (file) => page === file ? ' active' : '';
@@ -63,7 +64,7 @@
     <nav class="navbar navbar-expand-lg site-navbar fixed-top" id="siteNavbar" aria-label="Main navigation">
       <div class="container">
         <a class="navbar-brand brand-mark" href="${homeUrl}" aria-label="${brandLabel} home">
-          <img src="/images/Logo.png" alt="${brandLabel}" class="brand-logo">
+          <img src="${rootBase}/images/Logo.png" alt="${brandLabel}" class="brand-logo">
         </a>
 
         <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-label="Open menu">
@@ -104,7 +105,7 @@
 
     <div class="offcanvas offcanvas-start site-mobile-menu" id="mobileMenu" tabindex="-1" aria-label="Mobile navigation">
       <div class="offcanvas-header">
-        <a href="${homeUrl}" class="mobile-menu-brand" aria-label="${brandLabel} home"><img src="/images/Logo.png" alt="${brandLabel}"></a>
+        <a href="${homeUrl}" class="mobile-menu-brand" aria-label="${brandLabel} home"><img src="${rootBase}/images/Logo.png" alt="${brandLabel}"></a>
         <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
       </div>
       <div class="offcanvas-body">

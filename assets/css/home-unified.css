@@ -1,0 +1,134 @@
+/* Shared Prayaan Cabs homepages. Square-edged translucent booking surfaces. */
+.home-page .booking-first-screen{position:relative}
+.booking-legacy-anchor{position:absolute;top:0;left:0;scroll-margin-top:90px;pointer-events:none}
+.home-page .booking-first-screen .booking-hub-card{
+  color:#f3f8ff!important;
+  background:rgba(8,25,46,.53)!important;
+  border:1px solid rgba(164,207,249,.38)!important;
+  box-shadow:0 22px 60px rgba(0,12,32,.25)!important;
+  backdrop-filter:blur(4px);
+  -webkit-backdrop-filter:blur(4px);
+}
+.home-page .booking-first-screen .booking-form-card{
+  color:#f3f8ff!important;
+  background:rgba(8,28,51,.35)!important;
+  border:1px solid rgba(156,201,243,.20)!important;
+  box-shadow:none!important;
+}
+.home-page .booking-first-screen .booking-form-card .form-label,
+.home-page .booking-first-screen .booking-form-card label,
+.home-page .booking-first-screen .booking-form-card h5,
+.home-page .booking-first-screen .booking-form-card h6,
+.home-page .booking-first-screen #vehicleTariffSection>h5{color:#f3f8ff!important}
+.home-page .booking-first-screen .booking-form-card label i{color:#91ccff!important}
+.home-page .booking-first-screen .trip-type-selector-horizontal{
+  background:rgba(7,24,45,.28)!important;
+  border-color:rgba(178,214,248,.36)!important;
+}
+.home-page .booking-first-screen .trip-type-btn-horizontal{
+  color:#e4f1ff!important;background:rgba(120,175,230,.13)!important;
+  border-right-color:rgba(178,214,248,.26)!important;
+  font-weight:700!important;
+}
+.home-page .booking-first-screen .trip-type-btn-horizontal:hover,
+.home-page .booking-first-screen .trip-type-btn-horizontal.active{
+  color:#fff!important;
+  background:linear-gradient(135deg,#0a355b,#0c75cb)!important;
+}
+.home-page .booking-first-screen .booking-form-card :is(.form-control,.form-select,select){
+  color:#f6faff!important;background:rgba(5,23,44,.42)!important;
+  border:1px solid rgba(174,211,244,.39)!important;
+  color-scheme:dark;
+  min-width:0;max-width:100%;
+}
+.home-page .booking-first-screen .booking-form-card :is(.form-control,.form-select,select):focus{
+  border-color:#9ad6ff!important;
+  box-shadow:0 0 0 2px rgba(117,190,255,.23)!important;
+  background:rgba(5,23,44,.62)!important;
+  outline:none;
+}
+.home-page .booking-first-screen .booking-form-card .form-control::placeholder{color:#c4d4e6!important;opacity:1}
+.home-page .booking-first-screen select option{background:#102b47;color:#fff}
+.home-page .booking-first-screen .booking-form-card input[type=datetime-local]{min-width:0;max-width:100%;width:100%}
+.home-page .booking-first-screen .booking-form-card input[type=datetime-local]::-webkit-calendar-picker-indicator{opacity:.95;cursor:pointer}
+.home-page .booking-first-screen .booking-form-card .form-check-input{
+  min-height:1.1em!important;width:1.1em!important;height:1.1em!important;padding:0!important;
+  background-color:rgba(5,23,44,.50)!important;border-color:#93b7d5!important;
+}
+.home-page .booking-first-screen .booking-form-card .form-check-input:checked{background-color:#0876e0!important;border-color:#9ad6ff!important}
+.home-page .booking-first-screen .booking-form-card .small-muted{color:#d3e2f0!important}
+.home-page .booking-first-screen .booking-form-card .text-danger{color:#ffb9b9!important}
+.home-page .booking-first-screen .booking-form-card .text-primary{color:#a4daff!important}
+.home-page .booking-first-screen .booking-form-card .text-success{color:#9bf1c3!important}
+.home-page .booking-first-screen .local-package-selector{
+  background:rgba(7,24,45,.28)!important;border-color:rgba(178,214,248,.36)!important;
+}
+.home-page .booking-first-screen .local-package-selector .package-option{
+  color:#e4f1ff!important;background:rgba(120,175,230,.13)!important;border-color:rgba(178,214,248,.26)!important;
+}
+.home-page .booking-first-screen .local-package-selector .package-option:hover,
+.home-page .booking-first-screen .local-package-selector .package-option.active{
+  background:linear-gradient(135deg,#0a355b,#0c75cb)!important;color:#fff!important;
+}
+.home-page .booking-first-screen .local-package-selector .package-detail{color:#d3e2f0!important}
+.home-page .booking-first-screen :is(.summary-box,#termsBox,.addon-options,#paymentOptionsSection,#fareBreakdownBox,.extra-charges-note){
+  color:#f3f8ff!important;background:rgba(5,23,44,.46)!important;border-color:rgba(178,214,248,.35)!important;
+}
+.home-page .booking-first-screen #fareBreakdownText{
+  color:#f3f8ff!important;white-space:pre-wrap;overflow-wrap:anywhere;
+}
+.home-page .booking-first-screen .btn-back,.home-page .booking-first-screen .add-stop-btn{
+  background:rgba(13,54,92,.65)!important;color:#d5ecff!important;border-color:rgba(164,207,249,.55)!important;
+}
+.home-page .booking-first-screen .booking-form-card a{color:#a4daff}
+.home-page .booking-first-screen .extra-charges-note i{color:#91ccff!important}
+/* Vehicle fare tiles deliberately retain their neutral backing for the car imagery and fare contrast. */
+.home-page .booking-first-screen .vehicle-tariff-card .text-primary{color:#0b66bd!important}
+.home-page .booking-first-screen .vehicle-tariff-card .text-success{color:#168049!important}
+.home-page .booking-first-screen .vehicle-tariff-card .small-muted{color:#5d7084!important}
+.home-page .booking-first-screen .vehicle-tariff-card .text-danger{color:#b82e39!important}
+@media(max-width:767.98px){
+  .home-page .booking-first-screen{padding:8px 0 26px!important}
+  .home-page .booking-first-screen>.container{padding-inline:10px!important}
+  .home-page .booking-first-screen .booking-hub-card{padding:4px!important;margin:0!important}
+  .home-page .booking-first-screen .booking-form-card{padding:12px!important}
+  .home-page .booking-first-screen .booking-premium-heading{display:none!important}
+  .home-page .booking-first-screen .form-section>.row{--bs-gutter-y:10px;--bs-gutter-x:10px}
+  .home-page .booking-first-screen .booking-form-card label{font-size:13px!important;line-height:1.3!important}
+  .home-page .booking-first-screen .booking-form-card :is(.form-control,.form-select,select){font-size:16px!important;min-height:43px!important;padding:8px 10px!important}
+  .home-page .booking-first-screen .booking-form-card .btn{font-size:14px!important;white-space:normal;min-width:0!important}
+  .home-page .booking-first-screen .booking-form-card h5{font-size:1rem!important;line-height:1.35}
+  .home-page .booking-first-screen .booking-form-card h6{font-size:.92rem!important;line-height:1.4}
+  .home-page .booking-first-screen .booking-spacer{width:32px}
+  .home-page .home-premium-hero{padding:36px 0 44px!important}
+  .home-page .home-hero-copy h1{font-size:clamp(1.72rem,7.1vw,2.45rem)!important;line-height:1.13!important;letter-spacing:-.035em!important;margin-bottom:12px!important}
+  .home-page .home-hero-copy p{font-size:.91rem!important;line-height:1.6!important}
+  .home-page .hero-kicker{font-size:.64rem!important;white-space:normal;max-width:100%;line-height:1.4}
+  .home-page .home-hero-actions{margin:20px 0 15px!important}
+  .home-page .home-hero-actions :is(.btn-main,.btn-ghost){font-size:.82rem!important;min-height:44px!important}
+  .home-page .section-shell :is(.section-heading,.section-header) h2,
+  .home-page .package-showcase h2,.home-page .service-split h2{font-size:clamp(1.4rem,6vw,2rem)!important;line-height:1.2}
+  .home-page .value-card h3,.home-page .package-mini-card h3{font-size:1.05rem!important;line-height:1.3}
+  .home-page .value-card p,.home-page .package-mini-card p{font-size:.86rem!important;line-height:1.5}
+}
+@media(max-width:375px){
+  .home-page .booking-first-screen>.container{padding-inline:7px!important}
+  .home-page .booking-first-screen .booking-form-card{padding:9px!important}
+  .home-page .booking-first-screen .trip-type-btn-horizontal{font-size:11.5px!important;min-height:37px!important;padding:7px 3px!important}
+  .home-page .booking-first-screen .booking-form-card label{font-size:12px!important}
+  .home-page .booking-first-screen .booking-form-card :is(.form-control,.form-select,select){font-size:16px!important;min-height:41px!important;padding:7px 8px!important}
+  .home-page .booking-first-screen .local-package-selector .package-option{padding:8px 3px!important;min-height:56px}
+  .home-page .booking-first-screen .local-package-selector .package-header{font-size:.75rem!important}
+  .home-page .booking-first-screen .local-package-selector .package-detail{font-size:.65rem!important}
+  .home-page .home-hero-copy h1{font-size:clamp(1.55rem,7.4vw,1.78rem)!important}
+  .home-page .home-hero-actions{grid-template-columns:1fr!important}
+  .home-page .hero-kicker{padding:7px 8px!important;font-size:.59rem!important}
+  .home-page .home-hero-media,.home-page .home-hero-media>img{min-height:240px!important}
+  .home-page .hero-media-card strong{font-size:1rem!important}
+  .home-page .hero-floating-badge{font-size:.72rem!important}
+}
+/* Override the legacy white booking-summary backing and keep the total legible. */
+.home-page .booking-first-screen #bookingPreviewSection{
+  color:#f3f8ff!important;background:transparent!important;border-color:rgba(178,214,248,.35)!important;box-shadow:none!important;
+}
+.home-page .booking-first-screen #totalFare{color:#9bf1c3!important}
