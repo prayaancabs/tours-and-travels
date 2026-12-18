@@ -15,3 +15,84 @@ body.pilgrimage-page .pilgrimage-note strong { color:#12213a; }
 @media (max-width: 767.98px) {
   body.pilgrimage-page .pilgrimage-note { margin-top:12px; }
 }
+
+/* A focused package card and enquiry-first popup, with the itinerary below. */
+body.pilgrimage-page .pilgrimage-card {
+  grid-template-columns: 132px minmax(0, 1fr) !important;
+  align-items: stretch;
+}
+body.pilgrimage-page .pilgrimage-card .mini-card-image {
+  min-height: 152px !important;
+  height: 100% !important;
+}
+body.pilgrimage-page .pilgrimage-card .mini-duration {
+  top: 7px !important;
+  left: 7px !important;
+  max-width: calc(100% - 14px);
+  white-space: normal;
+  line-height: 1.25;
+  text-align: left;
+  padding: 5px 6px;
+}
+body.pilgrimage-page .pilgrimage-card .mini-card-content {
+  display: flex;
+  flex-direction: column;
+  padding: 13px !important;
+  gap: 0;
+}
+body.pilgrimage-page .pilgrimage-card h3 {
+  font-size: 1rem !important;
+  line-height: 1.3;
+  margin: 0 0 6px;
+}
+body.pilgrimage-page .pilgrimage-card .mini-route {
+  font-size: .78rem !important;
+  font-weight: 600;
+  line-height: 1.45;
+  margin: 0 0 11px;
+  overflow-wrap: anywhere;
+}
+body.pilgrimage-page .pilgrimage-card .mini-actions {margin-top: auto;}
+body.pilgrimage-page .pilgrimage-card .quick-enquire-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 39px !important;
+  font-size: 13px !important;
+}
+body.pilgrimage-page .pilgrimage-enquiry-dialog {max-width: 700px;}
+body.pilgrimage-page .pilgrimage-enquiry-modal .modal-header {padding: 16px 20px;}
+body.pilgrimage-page .pilgrimage-enquiry-modal .modal-kicker {font-size: 12px; margin-bottom: 3px;}
+body.pilgrimage-page .pilgrimage-enquiry-modal .modal-title {font-size: 20px; line-height: 1.3;}
+body.pilgrimage-page .pilgrimage-enquiry-modal .modal-header p {font-size: 13px;line-height: 1.45; margin-top: 5px;}
+body.pilgrimage-page .pilgrimage-enquiry-modal .modal-body {padding: 20px;}
+body.pilgrimage-page .pilgrimage-fields {display: grid;grid-template-columns: repeat(2,minmax(0,1fr));gap: 14px;}
+body.pilgrimage-page .pilgrimage-fields>div {min-width: 0;}
+body.pilgrimage-page .pilgrimage-fields label {display: block;font-size: 13px !important;line-height: 1.4;margin: 0 0 5px;}
+body.pilgrimage-page .pilgrimage-fields input {display: block;width: 100%; min-width: 0;min-height: 44px;font-size: 14px !important;}
+body.pilgrimage-page .pilgrimage-whatsapp-btn {display: flex;gap: 8px;align-items: center;justify-content: center;background: #129764 !important;color: #fff !important;min-height: 44px;margin-top: 16px;font-size: 14px;font-weight: 800;}
+body.pilgrimage-page .pilgrimage-whatsapp-btn:hover {background:#0d7950 !important;}
+body.pilgrimage-page .pilgrimage-form-status {font-size: 12px;color: #a52d2d;line-height: 1.5; margin: 8px 0 0;}
+body.pilgrimage-page .pilgrimage-form-status:empty {display: none;}
+body.pilgrimage-page .pilgrimage-itinerary {margin-top: 20px;padding-top: 16px;border-top: 1px solid #dbe4ef;}
+body.pilgrimage-page .pilgrimage-itinerary .modal-subtitle {margin: 0 0 10px;font-size: 16px;line-height: 1.4;}
+body.pilgrimage-page .pilgrimage-itinerary .itinerary-list {gap: 8px;}
+body.pilgrimage-page .pilgrimage-itinerary .itinerary-item {padding: 10px;gap: 9px;font-size: 13px;line-height: 1.6;align-items: flex-start;box-shadow: none;}
+body.pilgrimage-page .pilgrimage-itinerary .itinerary-item strong {display: inline-flex;justify-content: center;align-items: center;width: auto; min-height: 29px;height: auto; flex: 0 0 51px;padding: 4px 5px;background: #eef5ff;font-size: 11px;line-height: 1.2;box-shadow: none;white-space: nowrap;}
+body.pilgrimage-page .pilgrimage-itinerary .itinerary-item span {min-width:0;overflow-wrap: anywhere;}
+@media(max-width:767.98px){
+  body.pilgrimage-page .pilgrimage-card {grid-template-columns: 112px minmax(0,1fr) !important;}
+  body.pilgrimage-page .pilgrimage-card .mini-card-image {min-height: 138px !important;}
+  body.pilgrimage-page .pilgrimage-card .mini-card-content {padding: 11px !important;}
+  body.pilgrimage-page .pilgrimage-card h3 {font-size: 14px !important;}
+  body.pilgrimage-page .pilgrimage-card .mini-route {font-size: 12px !important;}
+  body.pilgrimage-page .pilgrimage-enquiry-modal .modal-header {padding: 13px;}
+  body.pilgrimage-page .pilgrimage-enquiry-modal .modal-title {font-size: 17px;}
+  body.pilgrimage-page .pilgrimage-enquiry-modal .modal-header p {font-size: 12px;}
+  body.pilgrimage-page .pilgrimage-enquiry-modal .modal-body {padding: 13px;}
+  body.pilgrimage-page .pilgrimage-fields {grid-template-columns: 1fr;gap: 10px;}
+  body.pilgrimage-page .pilgrimage-fields input {font-size: 16px !important;}
+  body.pilgrimage-page .pilgrimage-itinerary {margin-top: 16px;padding-top: 12px;}
+}
+@media(max-width:360px){body.pilgrimage-page .pilgrimage-card {grid-template-columns: 99px minmax(0,1fr) !important;}}

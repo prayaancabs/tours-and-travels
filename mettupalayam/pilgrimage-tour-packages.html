@@ -14,9 +14,9 @@
 <script defer src="../assets/js/tracking.js"></script>
 <link href="../style.css?v=6.1" rel="stylesheet">
 <link href="../tour-packages.css?v=6.1" rel="stylesheet">
-<link href="../assets/css/premium.css?v=6.1" rel="stylesheet">
+<link href="../assets/css/premium.css?v=12.18.2" rel="stylesheet">
 <link href="../assets/css/sharp.css?v=6.1" rel="stylesheet">
-<link href="../assets/css/pilgrimage.css?v=1.0" rel="stylesheet">
+<link href="../assets/css/pilgrimage.css?v=12.18.3" rel="stylesheet">
 </head>
 <body class="tour-page pilgrimage-page inner-page">
 <div id="site-header"></div><script src="../assets/js/header.js"></script>
@@ -46,58 +46,43 @@
       <div class="tour-results-panel">
         <div class="tour-results-top"><div><span id="activeDurationLabel">All Packages</span><h3 id="activeDurationTitle">All pilgrimage routes from Mettupalayam</h3></div><strong id="packageCount">0 packages</strong></div>
         <div aria-live="polite" class="tour-list-grid" id="packageGrid"></div>
-        <div class="pilgrimage-note"><strong>Note:</strong> Temple timings, darshan queues, seasonal restrictions and accommodation can affect the final day plan. The itinerary can be adjusted before confirmation.</div>
+        <div class="pilgrimage-note"><strong>Note:</strong> Temple timings, darshan queues and seasonal restrictions may affect the final itinerary.</div>
       </div>
     </div>
   </div>
 </section>
 </main>
 
-<div class="modal fade" id="packageModal" tabindex="-1" aria-hidden="true">
-  <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable"><div class="modal-content package-modal">
-    <div class="modal-header"><div><span class="modal-kicker" id="modalPackageDuration"></span><h5 class="modal-title" id="modalPackageTitle">Package Details</h5><p id="modalPackageRoute">Route</p></div><button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button></div>
-    <div class="modal-body">
-      <ul class="nav package-detail-tabs" id="packageDetailTabs" role="tablist">
-        <li class="nav-item"><button class="nav-link" data-bs-target="#packageOverviewTab" data-bs-toggle="tab" id="packageOverviewBtn" type="button">Overview</button></li>
-        <li class="nav-item"><button class="nav-link active" data-bs-target="#packageItineraryTab" data-bs-toggle="tab" id="packageItineraryBtn" type="button">Itinerary</button></li>
-        <li class="nav-item"><button class="nav-link" data-bs-target="#packageEnquiryTab" data-bs-toggle="tab" id="packageEnquiryBtn" type="button">Enquire Now</button></li>
-      </ul>
-      <div class="tab-content package-tab-content">
-        <div class="tab-pane fade" id="packageOverviewTab">
-          <div class="package-overview-card">
-            <div class="overview-box"><small>Package ID</small><strong id="modalPackageId">-</strong></div>
-            <div class="overview-box"><small>Duration</small><strong id="modalOverviewDuration">-</strong></div>
-            <div class="overview-box"><small>Category</small><strong id="modalOverviewCategory">-</strong></div>
-            <div class="overview-box"><small>Route</small><strong id="modalOverviewRoute">-</strong></div>
+<div class="modal fade" id="packageModal" tabindex="-1" aria-hidden="true" aria-labelledby="modalPackageTitle">
+  <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable pilgrimage-enquiry-dialog">
+    <div class="modal-content package-modal pilgrimage-enquiry-modal">
+      <div class="modal-header">
+        <div><span class="modal-kicker" id="modalPackageDuration"></span><h2 class="modal-title" id="modalPackageTitle">Pilgrimage Enquiry</h2><p id="modalPackageRoute"></p></div>
+        <button class="btn-close btn-close-white" type="button" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="packageEnquiryForm" data-prevent-submit="true" novalidate>
+          <div class="pilgrimage-fields">
+            <div><label for="packageFrom">Pickup / From</label><input id="packageFrom" type="text" placeholder="Enter pickup location" maxlength="200" required></div>
+            <div><label for="packageDrop">Drop Location</label><input id="packageDrop" type="text" placeholder="Enter drop location" maxlength="200" required></div>
+            <div><label for="packagePickupDateTime">Pickup Date &amp; Time</label><input id="packagePickupDateTime" type="datetime-local" required></div>
+            <div><label for="passengerCount">Passenger Count</label><input id="passengerCount" type="number" inputmode="numeric" min="1" step="1" value="1" required></div>
           </div>
-          <p class="modal-summary-text" id="modalOverviewSummary"></p>
-          <button class="modal-tab-enquire-btn" id="goToEnquiryTab" type="button">Enquire For This Package</button>
-        </div>
-        <div class="tab-pane fade show active" id="packageItineraryTab"><div class="modal-badges" id="modalPackageBadges"></div><h6 class="modal-subtitle">Itinerary</h6><div class="itinerary-list" id="modalItinerary"></div><button class="modal-tab-enquire-btn" id="goToEnquiryTabFromItinerary" type="button">Enquire Now</button></div>
-        <div class="tab-pane fade" id="packageEnquiryTab"><div id="modalEnquiryFormArea"><h6 class="modal-subtitle">Send Enquiry</h6>
-          <form data-prevent-submit="true" id="packageEnquiryForm" novalidate>
-            <div class="row g-3">
-              <div class="col-md-6"><label>Pickup / From</label><input id="packageFrom" placeholder="Enter your pickup location" required type="text"></div>
-              <div class="col-md-6"><label>Destination / Package</label><input id="packageDestination" readonly required type="text"></div>
-              <div class="col-md-6"><label>Drop Location</label><input id="packageDrop" placeholder="Enter your drop location" required type="text"></div>
-              <div class="col-md-6"><label>Pickup Date &amp; Time</label><input id="packagePickupDateTime" required type="datetime-local"></div>
-              <div class="col-md-6"><label>Drop Date &amp; Time</label><input id="packageDropDateTime" required type="datetime-local"></div>
-              <div class="col-md-6"><label>Vehicle</label><select id="vehicleSelect" required><option value="">Select Vehicle</option><option>Sedan (4+1)</option><option>Ertiga (6+1)</option><option>Innova (7+1)</option><option>Innova Crysta (6+1)</option><option>Innova Crysta (7+1)</option><option>Toyota Hycross (7+1)</option><option>Tempo Traveller (12-18 Seater)</option><option>Urbania (12-16 Seater)</option><option>Coach (21 Seater)</option></select></div>
-              <div class="col-md-6"><label>Passenger Count</label><input id="passengerCount" min="1" value="1" required type="number"></div>
-              <div class="col-md-6"><label>Accommodation Required?</label><select id="packageAccommodation" required><option value="">Select</option><option value="Yes">Yes</option><option value="No">No</option></select></div>
-            </div>
-            <button class="package-submit-btn" id="previewPackageBtn" type="button">Preview &amp; Submit</button>
-          </form>
-        </div></div>
+          <button class="package-submit-btn pilgrimage-whatsapp-btn" type="submit" id="sendPackageWhatsapp"><i class="bi bi-whatsapp" aria-hidden="true"></i> Enquire on WhatsApp</button>
+          <p class="pilgrimage-form-status" id="pilgrimageFormStatus" role="status" aria-live="polite"></p>
+        </form>
+        <section class="pilgrimage-itinerary" aria-labelledby="pilgrimageItineraryTitle">
+          <h3 class="modal-subtitle" id="pilgrimageItineraryTitle">Itinerary</h3>
+          <div class="itinerary-list" id="modalItinerary"></div>
+        </section>
       </div>
     </div>
-  </div></div>
+  </div>
 </div>
-<div class="modal fade" id="previewPackageModal" tabindex="-1" aria-hidden="true"><div class="modal-dialog modal-dialog-centered"><div class="modal-content preview-modal"><div class="modal-header"><h5 class="modal-title">Confirm Your Enquiry</h5><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button></div><div class="modal-body" id="packagePreviewContent"></div><div class="modal-footer"><button class="modal-cancel" id="editPackagePreview" type="button">Edit</button><button class="modal-send" id="sendPackageWhatsapp" type="button">Send to WhatsApp</button></div></div></div></div>
 
 <div id="site-footer"></div><script src="../assets/js/footer.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-<script src="../assets/js/main.js"></script>
+<script src="../assets/js/main.js?v=12.18.2"></script>
 <script src="assets/js/pilgrimage-packages-data.js"></script>
-<script src="../assets/js/pilgrimage-packages.js"></script>
+<script src="../assets/js/pilgrimage-packages.js?v=12.18.3"></script>
 </body></html>

@@ -27,3 +27,19 @@
     revealItems.forEach(item => item.classList.add('show'));
   }
 })();
+
+// Open native date/time pickers from the entire input, not just the icon.
+// Delegation also covers fields added dynamically by the booking forms.
+document.addEventListener('click', function (event) {
+  if (event.button !== undefined && event.button !== 0) return;
+  const input = event.target.closest?.('input[type="date"], input[type="time"], input[type="datetime-local"]');
+  if (!input || input.disabled || input.readOnly) return;
+  if (typeof input.showPicker !== 'function') return; // Keep native behavior on older browsers.
+  try {
+    input.focus({preventScroll:true});
+    input.showPicker();
+    event.preventDefault(); // Avoid opening the native icon picker a second time.
+  } catch (_) {
+    // Unsupported or restricted browser: retain the original native click behavior.
+  }
+}, true);

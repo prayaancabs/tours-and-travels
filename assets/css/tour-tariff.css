@@ -1,0 +1,115 @@
+/* Prayaan tariff browser. Compact table and two-pane layout from the supplied reference. */
+.tariff-page{--tour-border:#dbe2ea;--tour-soft:#f3f7fa;--tour-title:#071a33;--tour-price:#0f172a;background:#f5f8fb}
+.tariff-page .tour-page-hero{padding:32px 0 35px;background:linear-gradient(110deg,rgba(4,18,36,.9),rgba(5,35,65,.76)),url('../../images/flota.jpg') center 47%/cover no-repeat;color:#fff}
+.tariff-page .tour-page-title{font-size:clamp(1.65rem,3vw,2.6rem);font-weight:800;line-height:1.2;color:#fff;margin:0 0 7px;letter-spacing:-.025em}
+.tariff-page .tour-page-sub{font-size:.95rem;color:#d7e4f2;line-height:1.5;margin:0}
+.tariff-page .tour-layout{padding:18px 0 45px}
+.tariff-page .package-tabs-container{background:#fff;border:1px solid #e6edf2;padding:14px;margin-bottom:14px;box-shadow:0 8px 20px rgba(15,23,42,.04)}
+.tariff-page .package-tabs-header{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:12px}
+.tariff-page .package-tabs-title,.tariff-page .tour-sidebar-title{font-size:.88rem;line-height:1.3;color:#0b63ce;font-weight:700;text-transform:uppercase;letter-spacing:.04em;margin:0}
+.tariff-page .package-tabs-arrows{display:flex;align-items:center;gap:8px}
+.tariff-page .package-tabs-arrows button{width:32px;height:32px;display:grid;place-items:center;padding:0;border:1px solid #d7dee5;background:#fff;color:#334155;cursor:pointer}
+.tariff-page .package-tabs-arrows button:hover{background:#edf5ff;color:var(--tour-title)}
+.tariff-page .package-tabs-strip{overflow:hidden}
+.tariff-page .package-tabs-scroll{display:flex;gap:10px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;scroll-behavior:smooth;padding-bottom:2px;position:relative}
+.tariff-page .package-tabs-scroll::-webkit-scrollbar{display:none}
+.tariff-page .package-tab{flex:1 0 135px;min-width:135px;display:block;line-height:1.2;font-weight:700;font-size:.92rem;padding:12px 14px;border:1px solid #dbe2ea;background:#f3f7fa;color:#334155;white-space:nowrap;text-align:center;cursor:pointer}
+.tariff-page .package-tab small{display:block;font-size:.75rem;font-weight:500;margin-top:4px;color:#5d6879}
+.tariff-page .package-tab:hover,.tariff-page .tour-destination-btn:hover{border-color:#0b63ce;color:#0b63ce;background:#edf5ff}
+.tariff-page .package-tab.active,.tariff-page .tour-destination-btn.active{background:#071a33;color:#fff;border-color:#071a33;box-shadow:inset 0 -3px #eebc45}
+.tariff-page .package-tab.active small{color:#e5edf6}
+.tariff-page .tour-shell{overflow:hidden;background:#fff;border:1px solid #e6edf2;box-shadow:0 12px 35px rgba(15,23,42,.06)}
+.tariff-page .tour-sidebar{padding:14px;background:#fff;border-right:1px solid #e6edf2}
+.tariff-page .tour-sidebar-title{margin-bottom:12px}
+.tariff-page #destinationSidebar{display:flex;flex-direction:column;gap:8px}
+.tariff-page .tour-destination-btn{font-size:13px;line-height:1.4;display:block;text-align:left;width:100%;padding:10px 12px;border:1px solid #dbe2ea;background:#fff;color:#334155;font-weight:650;cursor:pointer}
+.tariff-page .tour-main{padding:14px;background:#fff;min-width:0}
+.tariff-page #tariffSection{scroll-margin-top:90px;min-width:0}
+.tariff-page .tour-topbar{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;margin-bottom:12px}
+.tariff-page .tour-current-title{margin:0 0 4px;font-weight:800;font-size:1.9rem;line-height:1.2;color:#071a33;letter-spacing:-.025em}
+.tariff-page .tour-current-sub{font-size:.98rem;line-height:1.4;color:#475569;margin:0}
+.tariff-page .tour-km{font-size:12px;line-height:1.4;font-weight:700;padding:6px 9px;border:1px solid #d7e3f4;background:#edf5ff;color:#0b63ce;text-align:center;flex-shrink:0}
+.tariff-page .tour-km:empty{display:none}
+.tariff-page .tariff-wrap,.tariff-page .itinerary-table-wrap{border:1px solid var(--tour-border);overflow:hidden;background:#fff;margin-bottom:14px}
+.tariff-page .tariff-table,.tariff-page .itinerary-table{border-collapse:collapse;table-layout:fixed;width:100%;margin:0}
+.tariff-page .tariff-table th,.tariff-page .tariff-table td,.tariff-page .itinerary-table th,.tariff-page .itinerary-table td{border:1px solid var(--tour-border);vertical-align:middle}
+.tariff-page .tariff-head,.tariff-page .itinerary-table thead{background:var(--tour-soft)}
+.tariff-page .tariff-head th{font-size:12px;font-weight:750;color:#334155;padding:10px 8px;text-align:center}
+.tariff-page .tariff-table th:first-child,.tariff-page .tariff-table td:first-child{width:45%;text-align:left}
+.tariff-page .tariff-table th:nth-child(2),.tariff-page .tariff-table td:nth-child(2){width:25%;text-align:center}
+.tariff-page .tariff-table th:nth-child(3),.tariff-page .tariff-table td:nth-child(3){width:30%;text-align:center}
+.tariff-page .tariff-table td{padding:10px 8px;font-size:13px;line-height:1.2;overflow-wrap:anywhere}
+.tariff-page .tariff-table tbody tr:nth-child(even),.tariff-page .itinerary-table tbody tr:nth-child(even){background:#fafcfe}
+.tariff-page .tariff-table .vehicle-name{margin:0;color:#0f172a;font-size:13px;font-weight:700;line-height:1.2}
+.tariff-page .tariff-table .vehicle-type{margin-top:3px;color:#64748b;font-size:11px;line-height:1.2}
+/* Reference tariff type scale: 14px desktop, 12px mobile. */
+.tariff-page .tariff-table .dynamic-tariff{margin:0;color:var(--tour-price);font-size:14px;font-weight:700;line-height:1.2;white-space:nowrap;letter-spacing:0}
+.tariff-page .tariff-table .on-request{color:#55667b;font-size:12px;white-space:normal}
+.tariff-page .btn-book-table{display:inline-flex;align-items:center;justify-content:center;width:100%;max-width:142px;min-width:0;min-height:38px;padding:8px 10px;border:0;background:#16a34a;color:#fff;font-size:12px;font-weight:750;line-height:1.1;white-space:nowrap;cursor:pointer}
+.tariff-page .btn-book-table:hover{background:#15803d;color:#fff}
+.tariff-page .btn-book-table.enquire-table{background:#071a33}
+.tariff-page .btn-book-table.enquire-table:hover{background:#0b63ce}
+.tariff-page .tour-note{font-size:12px;line-height:1.5;padding:9px 11px;margin:0 0 14px;border:1px solid #d9e9f8;background:#eef6ff;color:#486273}
+.tariff-page .itinerary-title-bar{font-size:15px;font-weight:750;background:#071a33;color:#fff;padding:11px 12px;margin:0}
+.tariff-page .itinerary-table th{font-size:12px;font-weight:750;text-align:left;padding:9px 10px;color:#334155}
+.tariff-page .itinerary-table td{font-size:13px;line-height:1.55;padding:10px 12px;color:#334155;overflow-wrap:break-word}
+.tariff-page .itinerary-table th:first-child,.tariff-page .itinerary-table td:first-child{width:110px;font-weight:700}
+.tariff-page .modal-tour .modal-content{border:0;box-shadow:0 12px 35px rgba(7,26,51,.2)}
+.tariff-page .modal-tour .modal-header{color:#fff;background:#071a33;padding:14px 18px}
+.tariff-page .modal-tour .modal-title{color:#fff;font-size:17px;font-weight:800;margin:0}
+.tariff-page .modal-tour .modal-body{padding:18px}
+.tariff-page .modal-tour .summary-box{margin:0 0 15px;background:#f3f7fa;border:1px solid #dbe2ea;padding:4px 12px}
+.tariff-page .modal-tour .summary-box>div{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;border-bottom:1px solid #e3eaf2;padding:7px 0;font-size:13px;line-height:1.4}
+.tariff-page .modal-tour .summary-box>div:last-child{border:0}
+.tariff-page .modal-tour .summary-box>div span{color:#5c6b7d;flex-shrink:0}
+.tariff-page .modal-tour .summary-box>div strong{text-align:right;overflow-wrap:anywhere}
+.tariff-page .modal-tour .form-label{font-weight:700;font-size:13px;margin-bottom:5px}
+.tariff-page .modal-tour .form-control{font-size:14px;min-height:44px;line-height:1.4;padding:9px 11px;border:1px solid #d1dbe6;background:#fbfdff}
+.tariff-page .modal-tour h3{font-size:17px;font-weight:750;margin:8px 0 12px;color:#071a33}
+.tariff-page .booking-action-row{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:8px}
+.tariff-page .booking-action-row.single-action{grid-template-columns:1fr}
+.tariff-page .booking-action-stack{display:grid;gap:8px}
+.tariff-page .whatsapp-btn-full,.tariff-page .pay-online-btn-full,.tariff-page .pay-back-btn{width:100%;min-height:45px;border:0;padding:10px 12px;display:inline-flex;align-items:center;justify-content:center;gap:5px;text-align:center;color:#fff;font-size:13px;font-weight:750;line-height:1.4;text-decoration:none}
+.tariff-page .whatsapp-btn-full{background:#129764}.tariff-page .whatsapp-btn-full:hover{background:#0d7a4f;color:#fff}
+.tariff-page .pay-online-btn-full{background:#0b63ce}.tariff-page .pay-online-btn-full:hover{background:#084f9f;color:#fff}
+.tariff-page .pay-back-btn{background:#53657a}.tariff-page .pay-back-btn:hover{background:#39495c;color:#fff}
+.tariff-page button:disabled{opacity:.65;cursor:not-allowed}
+.tariff-page .tour-form-status{font-size:12px;color:#4c5f76;margin-top:9px;line-height:1.5}
+.tariff-page [hidden]{display:none!important}
+.tariff-page.modal-open .bottom-contact-bar{visibility:hidden;pointer-events:none}
+@media(max-width:991.98px){
+  .tariff-page .package-tabs-container{padding:12px}
+  .tariff-page .package-tab{flex-basis:130px;min-width:130px;padding:10px 12px}
+  .tariff-page .tour-sidebar{padding:12px;border-right:0;border-bottom:1px solid #e6edf2}
+  .tariff-page #destinationSidebar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));max-height:238px;overflow-y:auto;gap:6px;padding:1px 2px 1px 1px}
+  .tariff-page .tour-main{padding:12px}
+  .tariff-page .tour-current-title{font-size:1.45rem}
+}
+@media(max-width:767.98px){
+  .tariff-page .tour-page-hero{padding:20px 0 23px}
+  .tariff-page .tour-page-title{font-size:20px;line-height:1.25}
+  .tariff-page .tour-page-sub{font-size:13px}
+  .tariff-page .tour-layout{padding:12px 0 78px}
+  .tariff-page .tour-layout>.container{padding-left:8px;padding-right:8px}
+  .tariff-page .tour-main,.tariff-page .tour-sidebar,.tariff-page .package-tabs-container{padding:10px}
+  .tariff-page .package-tabs-header{margin-bottom:8px}
+  .tariff-page .package-tab{font-size:12px;flex:0 0 108px;min-width:108px;padding:9px 10px}
+  .tariff-page .package-tab small{font-size:10px}
+  .tariff-page .tour-destination-btn{padding:8px;font-size:12px}
+  .tariff-page .tour-current-title{font-size:18px;line-height:1.3}
+  .tariff-page .tour-current-sub{font-size:12px}
+  .tariff-page .tour-km{font-size:10px;padding:5px;max-width:86px}
+  .tariff-page .tariff-head th{font-size:10px;padding:8px 5px}
+  .tariff-page .tariff-table td{padding:8px 5px;font-size:13px}
+  .tariff-page .tariff-table .vehicle-name{font-size:13px}
+  .tariff-page .tariff-table .vehicle-type{font-size:10px}
+  .tariff-page .tariff-table .dynamic-tariff{font-size:12px}
+  .tariff-page .btn-book-table{height:38px;max-width:110px;padding:0 6px;font-size:10px}
+  .tariff-page .tour-note{font-size:11px;padding:7px 8px}
+  .tariff-page .itinerary-table th{font-size:11px;padding:8px 9px}
+  .tariff-page .itinerary-table td{font-size:12px;padding:8px 9px}
+  .tariff-page .itinerary-table th:first-child,.tariff-page .itinerary-table td:first-child{width:60px}
+  .tariff-page .modal-tour .modal-body{padding:13px}
+  .tariff-page .modal-tour .form-control{font-size:16px}
+}
+@media(max-width:575.98px){.tariff-page .booking-action-row{grid-template-columns:1fr}.tariff-page .tour-topbar{gap:5px}}
